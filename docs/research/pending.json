@@ -1,10 +1,61 @@
 {
-  "generated_at": "2026-11-29T16:12:08.965412-05:00",
+  "generated_at": "2026-11-30T22:39:24.515805-05:00",
   "window": {
-    "from": "2026-11-23",
-    "to": "2026-11-29"
+    "from": "2026-11-24",
+    "to": "2026-11-30"
   },
   "jobs": [
+    {
+      "id": "ats-5faefdbc8f664cea",
+      "employer": "CrowdStrike",
+      "title": "Security Advisor I, Falcon Complete (Remote)",
+      "posted": "2026-11-30",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/United-Kingdom---Remote/Security-Advisor-I--Falcon-Complete--Remote-_R30933",
+      "fit_score": 22,
+      "role_family": "adjacent_other",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "hiring_manager_status": "Not identified",
+      "required_research": [
+        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
+        "Ask whether this requisition accepts H-1B change of employer and future PERM",
+        "Identify responsible hiring manager with public requisition/team evidence",
+        "Locate public job-specific LinkedIn announcement, if any",
+        "Find a publicly disclosed work email only, never infer address patterns",
+        "Verify job is currently open and location accepts Michigan resident",
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Original job posting date not independently verified; may be republished/approximate",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "US employment eligibility/location must be confirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ]
+    },
+    {
+      "id": "ats-01d002f1175fa47e",
+      "employer": "cohere",
+      "title": "AI Engineer - Cybersecurity",
+      "posted": "2026-11-27",
+      "url": "https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0/application",
+      "fit_score": 24,
+      "role_family": "unrelated",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "hiring_manager_status": "Not identified",
+      "required_research": [
+        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
+        "Ask whether this requisition accepts H-1B change of employer and future PERM",
+        "Identify responsible hiring manager with public requisition/team evidence",
+        "Locate public job-specific LinkedIn announcement, if any",
+        "Find a publicly disclosed work email only, never infer address patterns",
+        "Verify job is currently open and location accepts Michigan resident",
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Original job posting date not independently verified; may be republished/approximate",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "US employment eligibility/location must be confirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ]
+    },
     {
       "id": "ats-bb6c94b263ebd676",
       "employer": "Snowflake",
@@ -53,54 +104,6 @@
       ]
     },
     {
-      "id": "ats-c112e65ff74c9a3a",
-      "employer": "CrowdStrike",
-      "title": "Security Engineer II - Vulnerability Management (Hybrid)",
-      "posted": "2026-11-25",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Security-Engineer-II---Vulnerability-Management--Hybrid-_R30945",
-      "fit_score": 57,
-      "role_family": "offensive_appsec",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "hiring_manager_status": "Not identified",
-      "required_research": [
-        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
-        "Ask whether this requisition accepts H-1B change of employer and future PERM",
-        "Identify responsible hiring manager with public requisition/team evidence",
-        "Locate public job-specific LinkedIn announcement, if any",
-        "Find a publicly disclosed work email only, never infer address patterns",
-        "Verify job is currently open and location accepts Michigan resident",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Minimum experience requirements not confirmed",
-        "Original job posting date not independently verified; may be republished/approximate",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "Worksite and Michigan eligibility not confirmed"
-      ]
-    },
-    {
-      "id": "ats-ec78ec7e39e8f87f",
-      "employer": "CrowdStrike",
-      "title": "Security Engineer III - Vulnerability Management (Hybrid)",
-      "posted": "2026-11-25",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Security-Engineer-III---Vulnerability-Management--Hybrid-_R30946-1",
-      "fit_score": 57,
-      "role_family": "offensive_appsec",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "hiring_manager_status": "Not identified",
-      "required_research": [
-        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
-        "Ask whether this requisition accepts H-1B change of employer and future PERM",
-        "Identify responsible hiring manager with public requisition/team evidence",
-        "Locate public job-specific LinkedIn announcement, if any",
-        "Find a publicly disclosed work email only, never infer address patterns",
-        "Verify job is currently open and location accepts Michigan resident",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Minimum experience requirements not confirmed",
-        "Original job posting date not independently verified; may be republished/approximate",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "Worksite and Michigan eligibility not confirmed"
-      ]
-    },
-    {
       "id": "ats-47231cccd999fa88",
       "employer": "nvidia",
       "title": "GPU SW Security Engineer",
@@ -108,31 +111,6 @@
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/GPU-SW-Security-Engineer_JR2026536",
       "fit_score": 49,
       "role_family": "security_engineering",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "hiring_manager_status": "Not identified",
-      "required_research": [
-        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
-        "Ask whether this requisition accepts H-1B change of employer and future PERM",
-        "Identify responsible hiring manager with public requisition/team evidence",
-        "Locate public job-specific LinkedIn announcement, if any",
-        "Find a publicly disclosed work email only, never infer address patterns",
-        "Verify job is currently open and location accepts Michigan resident",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Original job posting date not independently verified; may be republished/approximate",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "Worksite and Michigan eligibility not confirmed"
-      ]
-    },
-    {
-      "id": "ats-7f2b2f2abb393984",
-      "employer": "nvidia",
-      "title": "Data Analytics Security Administrator",
-      "posted": "2026-11-25",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Data-Analytics-Security-Administrator_JR2029815",
-      "fit_score": 26,
-      "role_family": "adjacent_other",
       "sponsorship_evidence": "C_ask_recruiter",
       "hiring_manager_status": "Not identified",
       "required_research": [
