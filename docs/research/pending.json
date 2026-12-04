@@ -1,10 +1,82 @@
 {
-  "generated_at": "2026-12-03T10:43:11.875309-05:00",
+  "generated_at": "2026-12-04T16:24:39.418374-05:00",
   "window": {
-    "from": "2026-11-27",
-    "to": "2026-12-03"
+    "from": "2026-11-28",
+    "to": "2026-12-04"
   },
   "jobs": [
+    {
+      "id": "ats-e8755b7cb901ef92",
+      "employer": "notion",
+      "title": "Security Engineer, Detection and Response",
+      "posted": "2026-12-04",
+      "url": "https://jobs.ashbyhq.com/notion/0421eae1-7c22-4cd0-a040-53bb021d89b6/application",
+      "fit_score": 77,
+      "role_family": "security_engineering",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "hiring_manager_status": "Not identified",
+      "required_research": [
+        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
+        "Ask whether this requisition accepts H-1B change of employer and future PERM",
+        "Identify responsible hiring manager with public requisition/team evidence",
+        "Locate public job-specific LinkedIn announcement, if any",
+        "Find a publicly disclosed work email only, never infer address patterns",
+        "Verify job is currently open and location accepts Michigan resident",
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Original job posting date not independently verified; may be republished/approximate",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "US employment eligibility/location must be confirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ]
+    },
+    {
+      "id": "ats-f543899a7ce0e5fc",
+      "employer": "Anthropic",
+      "title": "Security Software Engineer, Claude Code",
+      "posted": "2026-12-04",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
+      "fit_score": 4,
+      "role_family": "adjacent_other",
+      "sponsorship_evidence": "A_verified_posting",
+      "hiring_manager_status": "Not identified",
+      "required_research": [
+        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
+        "Ask whether this requisition accepts H-1B change of employer and future PERM",
+        "Identify responsible hiring manager with public requisition/team evidence",
+        "Locate public job-specific LinkedIn announcement, if any",
+        "Find a publicly disclosed work email only, never infer address patterns",
+        "Verify job is currently open and location accepts Michigan resident",
+        "Full-time employment type not confirmed",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "Technical fit not sufficiently supported by job description",
+        "Worksite and Michigan eligibility not confirmed"
+      ]
+    },
+    {
+      "id": "ats-a29d612d7480e675",
+      "employer": "Coinbase",
+      "title": "Cyber Defense & Response Engineer",
+      "posted": "2026-12-03",
+      "url": "https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388",
+      "fit_score": 43,
+      "role_family": "adjacent_other",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "hiring_manager_status": "Not identified",
+      "required_research": [
+        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
+        "Ask whether this requisition accepts H-1B change of employer and future PERM",
+        "Identify responsible hiring manager with public requisition/team evidence",
+        "Locate public job-specific LinkedIn announcement, if any",
+        "Find a publicly disclosed work email only, never infer address patterns",
+        "Verify job is currently open and location accepts Michigan resident",
+        "Confirm Michigan is permitted for this US-remote position",
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Full-time employment type not confirmed",
+        "Low technical relevance score; not an apply-ready recommendation"
+      ]
+    },
     {
       "id": "ats-86df7076b5b2558d",
       "employer": "Spotify",
@@ -51,31 +123,6 @@
         "Full-time employment type not confirmed",
         "Low technical relevance score; not an apply-ready recommendation",
         "Minimum experience requirements not confirmed",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "US employment eligibility/location must be confirmed",
-        "Worksite and Michigan eligibility not confirmed"
-      ]
-    },
-    {
-      "id": "ats-01d002f1175fa47e",
-      "employer": "cohere",
-      "title": "AI Engineer - Cybersecurity",
-      "posted": "2026-11-27",
-      "url": "https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0/application",
-      "fit_score": 24,
-      "role_family": "unrelated",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "hiring_manager_status": "Not identified",
-      "required_research": [
-        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
-        "Ask whether this requisition accepts H-1B change of employer and future PERM",
-        "Identify responsible hiring manager with public requisition/team evidence",
-        "Locate public job-specific LinkedIn announcement, if any",
-        "Find a publicly disclosed work email only, never infer address patterns",
-        "Verify job is currently open and location accepts Michigan resident",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Original job posting date not independently verified; may be republished/approximate",
         "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
         "US employment eligibility/location must be confirmed",
         "Worksite and Michigan eligibility not confirmed"

@@ -1,0 +1,666 @@
+{
+  "engine_version": "3.0",
+  "generated_at": "2026-12-04T16:24:39.418374-05:00",
+  "window": {
+    "from": "2026-11-28",
+    "to": "2026-12-04"
+  },
+  "verified_history": [],
+  "research_pending": [
+    {
+      "id": "ats-e8755b7cb901ef92",
+      "employer": "notion",
+      "title": "Security Engineer, Detection and Response",
+      "location": "Tokyo, Japan",
+      "posted": "2026-12-04",
+      "posted_date_quality": "ashby_last_published",
+      "url": "https://jobs.ashbyhq.com/notion/0421eae1-7c22-4cd0-a040-53bb021d89b6/application",
+      "salary": null,
+      "years_required": 4,
+      "keywords_matched": [
+        "Azure",
+        "Detection Engineering",
+        "Python",
+        "Incident Response",
+        "AI Security",
+        "Threat Hunting"
+      ],
+      "fit_score": 77,
+      "seniority": "core",
+      "role_family": "security_engineering",
+      "location_verdict": "location_pending",
+      "relevance_status": "strong",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
+      "sponsorship_entity": "notion",
+      "sponsorship_source": null,
+      "perm_status": "Not verified",
+      "department": "Security",
+      "requisition_id": "0421eae1-7c22-4cd0-a040-53bb021d89b6",
+      "source_board": "ashby:notion",
+      "source_verified": true,
+      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
+      "hiring_manager_status": "Not identified",
+      "hiring_manager_name": null,
+      "hiring_manager_email": null,
+      "hiring_post_url": null,
+      "why_fit": "Core cyber role: security engineering. Matched technologies: Azure, Detection Engineering, Python, Incident Response, AI Security, Threat Hunting.",
+      "review_reasons": [
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Original job posting date not independently verified; may be republished/approximate",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "US employment eligibility/location must be confirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ],
+      "verification_status": "research_pending"
+    },
+    {
+      "id": "ats-f543899a7ce0e5fc",
+      "employer": "Anthropic",
+      "title": "Security Software Engineer, Claude Code",
+      "location": "San Francisco, CA | New York City, NY",
+      "posted": "2026-12-04",
+      "posted_date_quality": "greenhouse_first_published",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
+      "salary": null,
+      "years_required": null,
+      "keywords_matched": [
+        "Application Security"
+      ],
+      "fit_score": 4,
+      "seniority": "core",
+      "role_family": "adjacent_other",
+      "location_verdict": "location_pending",
+      "relevance_status": "low",
+      "sponsorship_evidence": "A_verified_posting",
+      "sponsorship_note": "Employer ATS posting refers to visa sponsorship. Confirm the specific H-1B transfer and PERM with recruiter.",
+      "sponsorship_entity": "Anthropic",
+      "sponsorship_source": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
+      "perm_status": "Not verified",
+      "department": "Security",
+      "requisition_id": "5501749008",
+      "source_board": "greenhouse:anthropic",
+      "source_verified": true,
+      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
+      "hiring_manager_status": "Not identified",
+      "hiring_manager_name": null,
+      "hiring_manager_email": null,
+      "hiring_post_url": null,
+      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: Application Security.",
+      "review_reasons": [
+        "Full-time employment type not confirmed",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "Technical fit not sufficiently supported by job description",
+        "Worksite and Michigan eligibility not confirmed"
+      ],
+      "verification_status": "research_pending"
+    },
+    {
+      "id": "ats-a29d612d7480e675",
+      "employer": "Coinbase",
+      "title": "Cyber Defense & Response Engineer",
+      "location": "Remote - USA",
+      "posted": "2026-12-03",
+      "posted_date_quality": "greenhouse_first_published",
+      "url": "https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388",
+      "salary": null,
+      "years_required": 2,
+      "keywords_matched": [
+        "SIEM",
+        "SOAR",
+        "EDR",
+        "Incident Response",
+        "AI Security",
+        "Threat Hunting"
+      ],
+      "fit_score": 43,
+      "seniority": "core",
+      "role_family": "adjacent_other",
+      "location_verdict": "us_remote_unverified",
+      "relevance_status": "low",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
+      "sponsorship_entity": "Coinbase",
+      "sponsorship_source": null,
+      "perm_status": "Not verified",
+      "department": "Security & Privacy",
+      "requisition_id": "8439388",
+      "source_board": "greenhouse:coinbase",
+      "source_verified": true,
+      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
+      "hiring_manager_status": "Not identified",
+      "hiring_manager_name": null,
+      "hiring_manager_email": null,
+      "hiring_post_url": null,
+      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: SIEM, SOAR, EDR, Incident Response, AI Security, Threat Hunting.",
+      "review_reasons": [
+        "Confirm Michigan is permitted for this US-remote position",
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Full-time employment type not confirmed",
+        "Low technical relevance score; not an apply-ready recommendation"
+      ],
+      "verification_status": "research_pending"
+    },
+    {
+      "id": "ats-86df7076b5b2558d",
+      "employer": "Spotify",
+      "title": "Security Engineer - Incident Management",
+      "location": "New York, NY",
+      "posted": "2026-12-01",
+      "posted_date_quality": "lever_created_at",
+      "url": "https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86/apply",
+      "salary": null,
+      "years_required": null,
+      "keywords_matched": [
+        "Incident Response"
+      ],
+      "fit_score": 40,
+      "seniority": "core",
+      "role_family": "security_engineering",
+      "location_verdict": "location_pending",
+      "relevance_status": "low",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
+      "sponsorship_entity": "Spotify",
+      "sponsorship_source": null,
+      "perm_status": "Not verified",
+      "department": "Engineering",
+      "requisition_id": "b6214bce-71f6-4368-b4eb-055ff3742e86",
+      "source_board": "lever:spotify",
+      "source_verified": true,
+      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
+      "hiring_manager_status": "Not identified",
+      "hiring_manager_name": null,
+      "hiring_manager_email": null,
+      "hiring_post_url": null,
+      "why_fit": "Core cyber role: security engineering. Matched technologies: Incident Response.",
+      "review_reasons": [
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "Technical fit not sufficiently supported by job description",
+        "Worksite and Michigan eligibility not confirmed"
+      ],
+      "verification_status": "research_pending"
+    },
+    {
+      "id": "ats-61fdd10ac16d4c5d",
+      "employer": "Robinhood",
+      "title": "Enterprise Security Intern (Summer 2027)",
+      "location": "Menlo Park, CA",
+      "posted": "2026-12-01",
+      "posted_date_quality": "greenhouse_first_published",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
+      "salary": null,
+      "years_required": null,
+      "keywords_matched": [
+        "SIEM",
+        "SOAR",
+        "EDR",
+        "Python",
+        "PowerShell"
+      ],
+      "fit_score": 22,
+      "seniority": "core",
+      "role_family": "adjacent_other",
+      "location_verdict": "location_pending",
+      "relevance_status": "low",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
+      "sponsorship_entity": "Robinhood",
+      "sponsorship_source": null,
+      "perm_status": "Not verified",
+      "department": "Enterprise Technology Division",
+      "requisition_id": "8383312",
+      "source_board": "greenhouse:robinhood",
+      "source_verified": true,
+      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
+      "hiring_manager_status": "Not identified",
+      "hiring_manager_name": null,
+      "hiring_manager_email": null,
+      "hiring_post_url": null,
+      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: SIEM, SOAR, EDR, Python, PowerShell.",
+      "review_reasons": [
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Full-time employment type not confirmed",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "US employment eligibility/location must be confirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ],
+      "verification_status": "research_pending"
+    }
+  ],
+  "sources": [
+    {
+      "name": "ashby:anthropic",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 404: Not Found"
+    },
+    {
+      "name": "ashby:cohere",
+      "status": "ok",
+      "total_postings": 114,
+      "candidate_postings": 3,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/cohere?includeCompensation=true"
+    },
+    {
+      "name": "ashby:exa",
+      "status": "ok",
+      "total_postings": 78,
+      "candidate_postings": 1,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/exa?includeCompensation=true"
+    },
+    {
+      "name": "ashby:fal-ai",
+      "status": "ok",
+      "total_postings": 53,
+      "candidate_postings": 1,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/fal-ai?includeCompensation=true"
+    },
+    {
+      "name": "ashby:kin",
+      "status": "ok",
+      "total_postings": 22,
+      "candidate_postings": 0,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/kin?includeCompensation=true"
+    },
+    {
+      "name": "ashby:lambda",
+      "status": "ok",
+      "total_postings": 106,
+      "candidate_postings": 0,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/lambda?includeCompensation=true"
+    },
+    {
+      "name": "ashby:langchain",
+      "status": "ok",
+      "total_postings": 103,
+      "candidate_postings": 2,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/langchain?includeCompensation=true"
+    },
+    {
+      "name": "ashby:linear",
+      "status": "ok",
+      "total_postings": 31,
+      "candidate_postings": 0,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/linear?includeCompensation=true"
+    },
+    {
+      "name": "ashby:mercor",
+      "status": "ok",
+      "total_postings": 102,
+      "candidate_postings": 0,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/mercor?includeCompensation=true"
+    },
+    {
+      "name": "ashby:notion",
+      "status": "ok",
+      "total_postings": 176,
+      "candidate_postings": 4,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/notion?includeCompensation=true"
+    },
+    {
+      "name": "ashby:openai",
+      "status": "ok",
+      "total_postings": 883,
+      "candidate_postings": 36,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true"
+    },
+    {
+      "name": "ashby:ramp",
+      "status": "ok",
+      "total_postings": 178,
+      "candidate_postings": 4,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ramp?includeCompensation=true"
+    },
+    {
+      "name": "ashby:replit",
+      "status": "ok",
+      "total_postings": 38,
+      "candidate_postings": 3,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/replit?includeCompensation=true"
+    },
+    {
+      "name": "ashby:retool",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 404: Not Found"
+    },
+    {
+      "name": "ashby:snowflake",
+      "status": "ok",
+      "total_postings": 401,
+      "candidate_postings": 3,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/snowflake?includeCompensation=true"
+    },
+    {
+      "name": "ashby:thinkingmachines",
+      "status": "ok",
+      "total_postings": 58,
+      "candidate_postings": 3,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/thinkingmachines?includeCompensation=true"
+    },
+    {
+      "name": "ashby:webflow",
+      "status": "ok",
+      "total_postings": 31,
+      "candidate_postings": 0,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/webflow?includeCompensation=true"
+    },
+    {
+      "name": "ashby:writer",
+      "status": "ok",
+      "total_postings": 47,
+      "candidate_postings": 3,
+      "url": "https://api.ashbyhq.com/posting-api/job-board/writer?includeCompensation=true"
+    },
+    {
+      "name": "greenhouse:affirm",
+      "status": "ok",
+      "total_postings": 226,
+      "candidate_postings": 0,
+      "url": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs"
+    },
+    {
+      "name": "greenhouse:anthropic",
+      "status": "ok",
+      "total_postings": 657,
+      "candidate_postings": 25,
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"
+    },
+    {
+      "name": "greenhouse:brex",
+      "status": "ok",
+      "total_postings": 262,
+      "candidate_postings": 0,
+      "url": "https://boards-api.greenhouse.io/v1/boards/brex/jobs"
+    },
+    {
+      "name": "greenhouse:chime",
+      "status": "ok",
+      "total_postings": 77,
+      "candidate_postings": 0,
+      "url": "https://boards-api.greenhouse.io/v1/boards/chime/jobs"
+    },
+    {
+      "name": "greenhouse:cloudflare",
+      "status": "ok",
+      "total_postings": 538,
+      "candidate_postings": 17,
+      "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs"
+    },
+    {
+      "name": "greenhouse:coinbase",
+      "status": "ok",
+      "total_postings": 261,
+      "candidate_postings": 6,
+      "url": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs"
+    },
+    {
+      "name": "greenhouse:datadog",
+      "status": "ok",
+      "total_postings": 391,
+      "candidate_postings": 1,
+      "url": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs"
+    },
+    {
+      "name": "greenhouse:discord",
+      "status": "ok",
+      "total_postings": 31,
+      "candidate_postings": 0,
+      "url": "https://boards-api.greenhouse.io/v1/boards/discord/jobs"
+    },
+    {
+      "name": "greenhouse:doordash",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 404: Not Found"
+    },
+    {
+      "name": "greenhouse:doordashusa",
+      "status": "ok",
+      "total_postings": 399,
+      "candidate_postings": 3,
+      "url": "https://boards-api.greenhouse.io/v1/boards/doordashusa/jobs"
+    },
+    {
+      "name": "greenhouse:elastic",
+      "status": "ok",
+      "total_postings": 366,
+      "candidate_postings": 2,
+      "url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs"
+    },
+    {
+      "name": "greenhouse:figma",
+      "status": "ok",
+      "total_postings": 135,
+      "candidate_postings": 3,
+      "url": "https://boards-api.greenhouse.io/v1/boards/figma/jobs"
+    },
+    {
+      "name": "greenhouse:geotab",
+      "status": "ok",
+      "total_postings": 57,
+      "candidate_postings": 1,
+      "url": "https://boards-api.greenhouse.io/v1/boards/geotab/jobs"
+    },
+    {
+      "name": "greenhouse:gusto",
+      "status": "ok",
+      "total_postings": 82,
+      "candidate_postings": 1,
+      "url": "https://boards-api.greenhouse.io/v1/boards/gusto/jobs"
+    },
+    {
+      "name": "greenhouse:hubspot",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 404: Not Found"
+    },
+    {
+      "name": "greenhouse:instacart",
+      "status": "ok",
+      "total_postings": 102,
+      "candidate_postings": 2,
+      "url": "https://boards-api.greenhouse.io/v1/boards/instacart/jobs"
+    },
+    {
+      "name": "greenhouse:intercom",
+      "status": "ok",
+      "total_postings": 127,
+      "candidate_postings": 4,
+      "url": "https://boards-api.greenhouse.io/v1/boards/intercom/jobs"
+    },
+    {
+      "name": "greenhouse:jrmconstructionmanagementllc",
+      "status": "ok",
+      "total_postings": 46,
+      "candidate_postings": 0,
+      "url": "https://boards-api.greenhouse.io/v1/boards/jrmconstructionmanagementllc/jobs"
+    },
+    {
+      "name": "greenhouse:lyft",
+      "status": "ok",
+      "total_postings": 147,
+      "candidate_postings": 0,
+      "url": "https://boards-api.greenhouse.io/v1/boards/lyft/jobs"
+    },
+    {
+      "name": "greenhouse:notion",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 404: Not Found"
+    },
+    {
+      "name": "greenhouse:okta",
+      "status": "ok",
+      "total_postings": 360,
+      "candidate_postings": 0,
+      "url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs"
+    },
+    {
+      "name": "greenhouse:oura",
+      "status": "ok",
+      "total_postings": 98,
+      "candidate_postings": 1,
+      "url": "https://boards-api.greenhouse.io/v1/boards/oura/jobs"
+    },
+    {
+      "name": "greenhouse:pinterest",
+      "status": "ok",
+      "total_postings": 146,
+      "candidate_postings": 0,
+      "url": "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs"
+    },
+    {
+      "name": "greenhouse:plaid",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 404: Not Found"
+    },
+    {
+      "name": "greenhouse:postman",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 404: Not Found"
+    },
+    {
+      "name": "greenhouse:reddit",
+      "status": "ok",
+      "total_postings": 168,
+      "candidate_postings": 0,
+      "url": "https://boards-api.greenhouse.io/v1/boards/reddit/jobs"
+    },
+    {
+      "name": "greenhouse:robinhood",
+      "status": "ok",
+      "total_postings": 179,
+      "candidate_postings": 2,
+      "url": "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs"
+    },
+    {
+      "name": "greenhouse:samsara",
+      "status": "ok",
+      "total_postings": 299,
+      "candidate_postings": 1,
+      "url": "https://boards-api.greenhouse.io/v1/boards/samsara/jobs"
+    },
+    {
+      "name": "greenhouse:scaleai",
+      "status": "ok",
+      "total_postings": 161,
+      "candidate_postings": 3,
+      "url": "https://boards-api.greenhouse.io/v1/boards/scaleai/jobs"
+    },
+    {
+      "name": "greenhouse:sentry",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 404: Not Found"
+    },
+    {
+      "name": "greenhouse:snowflake",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 404: Not Found"
+    },
+    {
+      "name": "greenhouse:stripe",
+      "status": "ok",
+      "total_postings": 750,
+      "candidate_postings": 12,
+      "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs"
+    },
+    {
+      "name": "greenhouse:writer",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 404: Not Found"
+    },
+    {
+      "name": "lever:coalfire",
+      "status": "ok",
+      "total_postings": 22,
+      "candidate_postings": 0,
+      "url": "https://api.lever.co/v0/postings/coalfire?mode=json"
+    },
+    {
+      "name": "lever:fullscript",
+      "status": "ok",
+      "total_postings": 14,
+      "candidate_postings": 0,
+      "url": "https://api.lever.co/v0/postings/fullscript?mode=json"
+    },
+    {
+      "name": "lever:motive",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 404: Not Found"
+    },
+    {
+      "name": "lever:netlify",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 404: Not Found"
+    },
+    {
+      "name": "lever:palantir",
+      "status": "ok",
+      "total_postings": 302,
+      "candidate_postings": 17,
+      "url": "https://api.lever.co/v0/postings/palantir?mode=json"
+    },
+    {
+      "name": "lever:spotify",
+      "status": "ok",
+      "total_postings": 110,
+      "candidate_postings": 5,
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json"
+    },
+    {
+      "name": "smartrecruiters:Visa",
+      "status": "ok",
+      "total_postings": 0,
+      "candidate_postings": 0,
+      "url": "https://api.smartrecruiters.com/v1/companies/Visa/postings"
+    },
+    {
+      "name": "workday:crowdstrike.wd5.myworkdayjobs.com|crowdstrike|crowdstrikecareers",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "workday:evolent.wd1.myworkdayjobs.com|evolent|external",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
+      "status": "ok",
+      "total_postings": 422,
+      "candidate_postings": 2,
+      "url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
+    {
+      "name": "workday:unisys.wd5.myworkdayjobs.com|unisys|External",
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "quality": {
+    "attempted_sources": 63,
+    "successful_sources": 47,
+    "failed_sources": 16,
+    "title_matched_candidates": 171,
+    "eligible_after_structural_screen": 5,
+    "employer_evidence_shortlist": 0,
+    "requires_manual_review": 5,
+    "excluded_by_reason": {
+      "adjacent_business_not_cyber_ic": 1,
+      "not_eligible_US_location": 4,
+      "outside_seven_day_window": 159,
+      "verified_ineligible_specific_requisition": 2
+    },
+    "run_seconds": 8.25
+  },
+  "disclaimer": "Sources are incomplete and some date fields are republished/approximate. Historical employer LCAs do not establish this vacancy will accept an H-1B transfer or PERM. Public professional contacts/hiring managers are not fabricated."
+}
