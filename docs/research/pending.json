@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T16:24:39.418374-05:00",
+  "generated_at": "2026-12-05T16:11:34.045348-05:00",
   "window": {
-    "from": "2026-11-28",
-    "to": "2026-12-04"
+    "from": "2026-11-29",
+    "to": "2026-12-05"
   },
   "jobs": [
     {
@@ -30,6 +30,31 @@
       ]
     },
     {
+      "id": "ats-5c28bc7b73107531",
+      "employer": "Anthropic",
+      "title": "Red Team Engineer, Safeguards",
+      "posted": "2026-12-04",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501564008",
+      "fit_score": 48,
+      "role_family": "offensive_appsec",
+      "sponsorship_evidence": "A_verified_posting",
+      "hiring_manager_status": "Not identified",
+      "required_research": [
+        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
+        "Ask whether this requisition accepts H-1B change of employer and future PERM",
+        "Identify responsible hiring manager with public requisition/team evidence",
+        "Locate public job-specific LinkedIn announcement, if any",
+        "Find a publicly disclosed work email only, never infer address patterns",
+        "Verify job is currently open and location accepts Michigan resident",
+        "Full-time employment type not confirmed",
+        "Job description contains compensation above $250k; confirm relevant pay band",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ]
+    },
+    {
       "id": "ats-f543899a7ce0e5fc",
       "employer": "Anthropic",
       "title": "Security Software Engineer, Claude Code",
@@ -47,6 +72,7 @@
         "Find a publicly disclosed work email only, never infer address patterns",
         "Verify job is currently open and location accepts Michigan resident",
         "Full-time employment type not confirmed",
+        "Job description contains compensation above $250k; confirm relevant pay band",
         "Low technical relevance score; not an apply-ready recommendation",
         "Minimum experience requirements not confirmed",
         "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
