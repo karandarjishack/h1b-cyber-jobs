@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-07T21:50:04.078255-05:00",
+  "generated_at": "2026-12-08T18:57:38.507278-05:00",
   "window": {
-    "from": "2026-12-01",
-    "to": "2026-12-07"
+    "from": "2026-12-02",
+    "to": "2026-12-08"
   },
   "jobs": [
     {
-      "id": "ats-e74f043f0269a550",
-      "employer": "Anthropic",
-      "title": "Platform Security Engineering — Robotics Security Researcher",
-      "posted": "2026-12-07",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008",
-      "fit_score": 45,
-      "role_family": "security_engineering",
-      "sponsorship_evidence": "A_verified_posting",
+      "id": "ats-d1ae29a303a2c675",
+      "employer": "Scale AI",
+      "title": "Site Reliability Engineer, Infrastructure & Security",
+      "posted": "2026-12-08",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761821005",
+      "fit_score": 9,
+      "role_family": "adjacent_other",
+      "sponsorship_evidence": "C_ask_recruiter",
       "hiring_manager_status": "Not identified",
       "required_research": [
         "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
@@ -22,8 +22,7 @@
         "Locate public job-specific LinkedIn announcement, if any",
         "Find a publicly disclosed work email only, never infer address patterns",
         "Verify job is currently open and location accepts Michigan resident",
-        "Full-time employment type not confirmed",
-        "Job description contains compensation above $250k; confirm relevant pay band",
+        "Exact employing-entity H-1B sponsorship evidence missing",
         "Low technical relevance score; not an apply-ready recommendation",
         "Minimum experience requirements not confirmed",
         "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
@@ -205,57 +204,6 @@
         "Exact employing-entity H-1B sponsorship evidence missing",
         "Full-time employment type not confirmed",
         "Low technical relevance score; not an apply-ready recommendation"
-      ]
-    },
-    {
-      "id": "ats-86df7076b5b2558d",
-      "employer": "Spotify",
-      "title": "Security Engineer - Incident Management",
-      "posted": "2026-12-01",
-      "url": "https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86/apply",
-      "fit_score": 40,
-      "role_family": "security_engineering",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "hiring_manager_status": "Not identified",
-      "required_research": [
-        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
-        "Ask whether this requisition accepts H-1B change of employer and future PERM",
-        "Identify responsible hiring manager with public requisition/team evidence",
-        "Locate public job-specific LinkedIn announcement, if any",
-        "Find a publicly disclosed work email only, never infer address patterns",
-        "Verify job is currently open and location accepts Michigan resident",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "Technical fit not sufficiently supported by job description",
-        "Worksite and Michigan eligibility not confirmed"
-      ]
-    },
-    {
-      "id": "ats-61fdd10ac16d4c5d",
-      "employer": "Robinhood",
-      "title": "Enterprise Security Intern (Summer 2027)",
-      "posted": "2026-12-01",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
-      "fit_score": 22,
-      "role_family": "adjacent_other",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "hiring_manager_status": "Not identified",
-      "required_research": [
-        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
-        "Ask whether this requisition accepts H-1B change of employer and future PERM",
-        "Identify responsible hiring manager with public requisition/team evidence",
-        "Locate public job-specific LinkedIn announcement, if any",
-        "Find a publicly disclosed work email only, never infer address patterns",
-        "Verify job is currently open and location accepts Michigan resident",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Full-time employment type not confirmed",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "US employment eligibility/location must be confirmed",
-        "Worksite and Michigan eligibility not confirmed"
       ]
     }
   ],
