@@ -1,12 +1,194 @@
 {
   "engine_version": "3.0",
-  "generated_at": "2026-12-06T16:08:45.373860-05:00",
+  "generated_at": "2026-12-07T21:50:04.078255-05:00",
   "window": {
-    "from": "2026-11-30",
-    "to": "2026-12-06"
+    "from": "2026-12-01",
+    "to": "2026-12-07"
   },
   "verified_history": [],
   "research_pending": [
+    {
+      "id": "ats-e74f043f0269a550",
+      "employer": "Anthropic",
+      "title": "Platform Security Engineering — Robotics Security Researcher",
+      "location": "San Francisco, CA; Seattle, WA",
+      "posted": "2026-12-07",
+      "posted_date_quality": "greenhouse_first_published",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008",
+      "salary": null,
+      "years_required": null,
+      "keywords_matched": [
+        "Python",
+        "Security Architecture"
+      ],
+      "fit_score": 45,
+      "seniority": "core",
+      "role_family": "security_engineering",
+      "location_verdict": "location_pending",
+      "relevance_status": "low",
+      "sponsorship_evidence": "A_verified_posting",
+      "sponsorship_note": "Employer ATS posting refers to visa sponsorship. Confirm the specific H-1B transfer and PERM with recruiter.",
+      "sponsorship_entity": "Anthropic",
+      "sponsorship_source": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008",
+      "perm_status": "Not verified",
+      "department": "Security",
+      "requisition_id": "5502405008",
+      "source_board": "greenhouse:anthropic",
+      "source_verified": true,
+      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
+      "hiring_manager_status": "Not identified",
+      "hiring_manager_name": null,
+      "hiring_manager_email": null,
+      "hiring_post_url": null,
+      "why_fit": "Core cyber role: security engineering. Matched technologies: Python, Security Architecture.",
+      "review_reasons": [
+        "Full-time employment type not confirmed",
+        "Job description contains compensation above $250k; confirm relevant pay band",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ],
+      "verification_status": "research_pending"
+    },
+    {
+      "id": "ats-3efd67b9c95bba24",
+      "employer": "notion",
+      "title": "Software Engineer, Infrastructure Security",
+      "location": "San Francisco, California, United States",
+      "posted": "2026-12-07",
+      "posted_date_quality": "ashby_last_published",
+      "url": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d/application",
+      "salary": null,
+      "years_required": null,
+      "keywords_matched": [
+        "Zero Trust",
+        "Incident Response",
+        "Identity Security",
+        "AI Security",
+        "Security Architecture"
+      ],
+      "fit_score": 22,
+      "seniority": "core",
+      "role_family": "adjacent_other",
+      "location_verdict": "location_pending",
+      "relevance_status": "low",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
+      "sponsorship_entity": "notion",
+      "sponsorship_source": null,
+      "perm_status": "Not verified",
+      "department": "Engineering",
+      "requisition_id": "6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
+      "source_board": "ashby:notion",
+      "source_verified": true,
+      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
+      "hiring_manager_status": "Not identified",
+      "hiring_manager_name": null,
+      "hiring_manager_email": null,
+      "hiring_post_url": null,
+      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: Zero Trust, Incident Response, Identity Security, AI Security, Security Architecture.",
+      "review_reasons": [
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Job description contains compensation above $250k; confirm relevant pay band",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Original job posting date not independently verified; may be republished/approximate",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ],
+      "verification_status": "research_pending"
+    },
+    {
+      "id": "ats-48b0bd9ea6df55ec",
+      "employer": "Salesforce",
+      "title": "GTM Strategy & Operations Associate — Salesforce Security Practice",
+      "location": "2 Locations",
+      "posted": "2026-12-07",
+      "posted_date_quality": "workday_start_date_unverified",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/GTM-Strategy---Operations-Associate---Salesforce-Security-Practice_JR369213",
+      "salary": null,
+      "years_required": null,
+      "keywords_matched": [
+        "Python",
+        "AI Security"
+      ],
+      "fit_score": 9,
+      "seniority": "core",
+      "role_family": "adjacent_other",
+      "location_verdict": "location_pending",
+      "relevance_status": "low",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
+      "sponsorship_entity": "Salesforce",
+      "sponsorship_source": null,
+      "perm_status": "Not verified",
+      "department": null,
+      "requisition_id": "JR369213",
+      "source_board": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
+      "source_verified": true,
+      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
+      "hiring_manager_status": "Not identified",
+      "hiring_manager_name": null,
+      "hiring_manager_email": null,
+      "hiring_post_url": null,
+      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: Python, AI Security.",
+      "review_reasons": [
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Original job posting date not independently verified; may be republished/approximate",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "US employment eligibility/location must be confirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ],
+      "verification_status": "research_pending"
+    },
+    {
+      "id": "ats-5680d5c63cfc55a3",
+      "employer": "Stripe",
+      "title": "Security GRC Analyst, BBSA",
+      "location": "Luxembourg",
+      "posted": "2026-12-07",
+      "posted_date_quality": "greenhouse_first_published",
+      "url": "https://stripe.com/jobs/search?gh_jid=8443028",
+      "salary": null,
+      "years_required": null,
+      "keywords_matched": [
+        "Vulnerability Management"
+      ],
+      "fit_score": 4,
+      "seniority": "core",
+      "role_family": "adjacent_other",
+      "location_verdict": "location_pending",
+      "relevance_status": "low",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
+      "sponsorship_entity": "Stripe",
+      "sponsorship_source": null,
+      "perm_status": "Not verified",
+      "department": "8505 Bridge - G&A",
+      "requisition_id": "8443028",
+      "source_board": "greenhouse:stripe",
+      "source_verified": true,
+      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
+      "hiring_manager_status": "Not identified",
+      "hiring_manager_name": null,
+      "hiring_manager_email": null,
+      "hiring_post_url": null,
+      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: Vulnerability Management.",
+      "review_reasons": [
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Full-time employment type not confirmed",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "Technical fit not sufficiently supported by job description",
+        "US employment eligibility/location must be confirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ],
+      "verification_status": "research_pending"
+    },
     {
       "id": "ats-e8755b7cb901ef92",
       "employer": "notion",
@@ -290,7 +472,7 @@
     {
       "name": "ashby:cohere",
       "status": "ok",
-      "total_postings": 113,
+      "total_postings": 111,
       "candidate_postings": 3,
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere?includeCompensation=true"
     },
@@ -318,42 +500,42 @@
     {
       "name": "ashby:lambda",
       "status": "ok",
-      "total_postings": 106,
+      "total_postings": 108,
       "candidate_postings": 0,
       "url": "https://api.ashbyhq.com/posting-api/job-board/lambda?includeCompensation=true"
     },
     {
       "name": "ashby:langchain",
       "status": "ok",
-      "total_postings": 103,
+      "total_postings": 104,
       "candidate_postings": 2,
       "url": "https://api.ashbyhq.com/posting-api/job-board/langchain?includeCompensation=true"
     },
     {
       "name": "ashby:linear",
       "status": "ok",
-      "total_postings": 30,
+      "total_postings": 31,
       "candidate_postings": 0,
       "url": "https://api.ashbyhq.com/posting-api/job-board/linear?includeCompensation=true"
     },
     {
       "name": "ashby:mercor",
       "status": "ok",
-      "total_postings": 103,
+      "total_postings": 101,
       "candidate_postings": 0,
       "url": "https://api.ashbyhq.com/posting-api/job-board/mercor?includeCompensation=true"
     },
     {
       "name": "ashby:notion",
       "status": "ok",
-      "total_postings": 177,
-      "candidate_postings": 4,
+      "total_postings": 173,
+      "candidate_postings": 5,
       "url": "https://api.ashbyhq.com/posting-api/job-board/notion?includeCompensation=true"
     },
     {
       "name": "ashby:openai",
       "status": "ok",
-      "total_postings": 884,
+      "total_postings": 886,
       "candidate_postings": 36,
       "url": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true"
     },
@@ -367,7 +549,7 @@
     {
       "name": "ashby:replit",
       "status": "ok",
-      "total_postings": 38,
+      "total_postings": 37,
       "candidate_postings": 3,
       "url": "https://api.ashbyhq.com/posting-api/job-board/replit?includeCompensation=true"
     },
@@ -407,21 +589,21 @@
     {
       "name": "greenhouse:affirm",
       "status": "ok",
-      "total_postings": 226,
+      "total_postings": 228,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs"
     },
     {
       "name": "greenhouse:anthropic",
       "status": "ok",
-      "total_postings": 666,
-      "candidate_postings": 26,
+      "total_postings": 681,
+      "candidate_postings": 27,
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"
     },
     {
       "name": "greenhouse:brex",
       "status": "ok",
-      "total_postings": 260,
+      "total_postings": 263,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/brex/jobs"
     },
@@ -435,28 +617,28 @@
     {
       "name": "greenhouse:cloudflare",
       "status": "ok",
-      "total_postings": 540,
-      "candidate_postings": 17,
+      "total_postings": 539,
+      "candidate_postings": 18,
       "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs"
     },
     {
       "name": "greenhouse:coinbase",
       "status": "ok",
-      "total_postings": 259,
+      "total_postings": 253,
       "candidate_postings": 6,
       "url": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs"
     },
     {
       "name": "greenhouse:datadog",
       "status": "ok",
-      "total_postings": 392,
+      "total_postings": 390,
       "candidate_postings": 1,
       "url": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs"
     },
     {
       "name": "greenhouse:discord",
       "status": "ok",
-      "total_postings": 32,
+      "total_postings": 31,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/discord/jobs"
     },
@@ -475,28 +657,28 @@
     {
       "name": "greenhouse:elastic",
       "status": "ok",
-      "total_postings": 366,
+      "total_postings": 371,
       "candidate_postings": 2,
       "url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs"
     },
     {
       "name": "greenhouse:figma",
       "status": "ok",
-      "total_postings": 132,
+      "total_postings": 137,
       "candidate_postings": 3,
       "url": "https://boards-api.greenhouse.io/v1/boards/figma/jobs"
     },
     {
       "name": "greenhouse:geotab",
       "status": "ok",
-      "total_postings": 57,
+      "total_postings": 55,
       "candidate_postings": 1,
       "url": "https://boards-api.greenhouse.io/v1/boards/geotab/jobs"
     },
     {
       "name": "greenhouse:gusto",
       "status": "ok",
-      "total_postings": 84,
+      "total_postings": 83,
       "candidate_postings": 1,
       "url": "https://boards-api.greenhouse.io/v1/boards/gusto/jobs"
     },
@@ -522,7 +704,7 @@
     {
       "name": "greenhouse:jrmconstructionmanagementllc",
       "status": "ok",
-      "total_postings": 46,
+      "total_postings": 44,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/jrmconstructionmanagementllc/jobs"
     },
@@ -541,21 +723,21 @@
     {
       "name": "greenhouse:okta",
       "status": "ok",
-      "total_postings": 358,
+      "total_postings": 351,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs"
     },
     {
       "name": "greenhouse:oura",
       "status": "ok",
-      "total_postings": 97,
+      "total_postings": 100,
       "candidate_postings": 1,
       "url": "https://boards-api.greenhouse.io/v1/boards/oura/jobs"
     },
     {
       "name": "greenhouse:pinterest",
       "status": "ok",
-      "total_postings": 145,
+      "total_postings": 142,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs"
     },
@@ -572,28 +754,28 @@
     {
       "name": "greenhouse:reddit",
       "status": "ok",
-      "total_postings": 171,
+      "total_postings": 175,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/reddit/jobs"
     },
     {
       "name": "greenhouse:robinhood",
       "status": "ok",
-      "total_postings": 179,
+      "total_postings": 178,
       "candidate_postings": 2,
       "url": "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs"
     },
     {
       "name": "greenhouse:samsara",
       "status": "ok",
-      "total_postings": 298,
+      "total_postings": 311,
       "candidate_postings": 1,
       "url": "https://boards-api.greenhouse.io/v1/boards/samsara/jobs"
     },
     {
       "name": "greenhouse:scaleai",
       "status": "ok",
-      "total_postings": 160,
+      "total_postings": 159,
       "candidate_postings": 3,
       "url": "https://boards-api.greenhouse.io/v1/boards/scaleai/jobs"
     },
@@ -610,8 +792,8 @@
     {
       "name": "greenhouse:stripe",
       "status": "ok",
-      "total_postings": 750,
-      "candidate_postings": 12,
+      "total_postings": 742,
+      "candidate_postings": 13,
       "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs"
     },
     {
@@ -622,7 +804,7 @@
     {
       "name": "lever:coalfire",
       "status": "ok",
-      "total_postings": 22,
+      "total_postings": 21,
       "candidate_postings": 0,
       "url": "https://api.lever.co/v0/postings/coalfire?mode=json"
     },
@@ -653,7 +835,7 @@
     {
       "name": "lever:spotify",
       "status": "ok",
-      "total_postings": 110,
+      "total_postings": 108,
       "candidate_postings": 5,
       "url": "https://api.lever.co/v0/postings/spotify?mode=json"
     },
@@ -682,8 +864,8 @@
     {
       "name": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
       "status": "ok",
-      "total_postings": 417,
-      "candidate_postings": 2,
+      "total_postings": 418,
+      "candidate_postings": 4,
       "url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
     },
     {
@@ -696,18 +878,19 @@
     "attempted_sources": 63,
     "successful_sources": 47,
     "failed_sources": 16,
-    "title_matched_candidates": 172,
-    "eligible_after_structural_screen": 6,
+    "title_matched_candidates": 178,
+    "eligible_after_structural_screen": 10,
     "employer_evidence_shortlist": 0,
-    "requires_manual_review": 6,
+    "requires_manual_review": 10,
     "excluded_by_reason": {
       "adjacent_business_not_cyber_ic": 1,
+      "explicit_no_sponsorship_or_citizenship_requirement": 1,
       "not_eligible_US_location": 4,
       "outside_seven_day_window": 158,
-      "six_plus_years_experience": 1,
+      "six_plus_years_experience": 2,
       "verified_ineligible_specific_requisition": 2
     },
-    "run_seconds": 6.25
+    "run_seconds": 4.21
   },
   "disclaimer": "Sources are incomplete and some date fields are republished/approximate. Historical employer LCAs do not establish this vacancy will accept an H-1B transfer or PERM. Public professional contacts/hiring managers are not fabricated."
 }
