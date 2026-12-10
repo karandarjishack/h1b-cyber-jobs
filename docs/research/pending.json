@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-08T18:57:38.507278-05:00",
+  "generated_at": "2026-12-09T22:58:20.875206-05:00",
   "window": {
-    "from": "2026-12-02",
-    "to": "2026-12-08"
+    "from": "2026-12-03",
+    "to": "2026-12-09"
   },
   "jobs": [
     {
-      "id": "ats-d1ae29a303a2c675",
-      "employer": "Scale AI",
-      "title": "Site Reliability Engineer, Infrastructure & Security",
-      "posted": "2026-12-08",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761821005",
-      "fit_score": 9,
-      "role_family": "adjacent_other",
+      "id": "ats-27dd042cad292257",
+      "employer": "Robinhood",
+      "title": "Software Engineer, AI Security",
+      "posted": "2026-12-09",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185",
+      "fit_score": 64,
+      "role_family": "ai_security",
       "sponsorship_evidence": "C_ask_recruiter",
       "hiring_manager_status": "Not identified",
       "required_research": [
@@ -23,9 +23,9 @@
         "Find a publicly disclosed work email only, never infer address patterns",
         "Verify job is currently open and location accepts Michigan resident",
         "Exact employing-entity H-1B sponsorship evidence missing",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
+        "Full-time employment type not confirmed",
         "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "US employment eligibility/location must be confirmed",
         "Worksite and Michigan eligibility not confirmed"
       ]
     },
@@ -52,32 +52,6 @@
         "Minimum experience requirements not confirmed",
         "Original job posting date not independently verified; may be republished/approximate",
         "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "Worksite and Michigan eligibility not confirmed"
-      ]
-    },
-    {
-      "id": "ats-48b0bd9ea6df55ec",
-      "employer": "Salesforce",
-      "title": "GTM Strategy & Operations Associate — Salesforce Security Practice",
-      "posted": "2026-12-07",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/GTM-Strategy---Operations-Associate---Salesforce-Security-Practice_JR369213",
-      "fit_score": 9,
-      "role_family": "adjacent_other",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "hiring_manager_status": "Not identified",
-      "required_research": [
-        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
-        "Ask whether this requisition accepts H-1B change of employer and future PERM",
-        "Identify responsible hiring manager with public requisition/team evidence",
-        "Locate public job-specific LinkedIn announcement, if any",
-        "Find a publicly disclosed work email only, never infer address patterns",
-        "Verify job is currently open and location accepts Michigan resident",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Original job posting date not independently verified; may be republished/approximate",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "US employment eligibility/location must be confirmed",
         "Worksite and Michigan eligibility not confirmed"
       ]
     },
