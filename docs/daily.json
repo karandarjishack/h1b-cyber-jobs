@@ -1,9 +1,9 @@
 {
   "engine_version": "3.0",
-  "generated_at": "2026-12-12T01:25:19.742996-05:00",
+  "generated_at": "2026-12-13T00:06:50.453137-05:00",
   "window": {
-    "from": "2026-12-06",
-    "to": "2026-12-12"
+    "from": "2026-12-07",
+    "to": "2026-12-13"
   },
   "verified_history": [],
   "research_pending": [
@@ -382,7 +382,7 @@
     {
       "name": "ashby:cohere",
       "status": "ok",
-      "total_postings": 114,
+      "total_postings": 117,
       "candidate_postings": 3,
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere?includeCompensation=true"
     },
@@ -445,7 +445,7 @@
     {
       "name": "ashby:openai",
       "status": "ok",
-      "total_postings": 905,
+      "total_postings": 904,
       "candidate_postings": 36,
       "url": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true"
     },
@@ -471,7 +471,7 @@
     {
       "name": "ashby:snowflake",
       "status": "ok",
-      "total_postings": 410,
+      "total_postings": 411,
       "candidate_postings": 3,
       "url": "https://api.ashbyhq.com/posting-api/job-board/snowflake?includeCompensation=true"
     },
@@ -527,14 +527,14 @@
     {
       "name": "greenhouse:cloudflare",
       "status": "ok",
-      "total_postings": 553,
-      "candidate_postings": 17,
+      "total_postings": 551,
+      "candidate_postings": 16,
       "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs"
     },
     {
       "name": "greenhouse:coinbase",
       "status": "ok",
-      "total_postings": 243,
+      "total_postings": 245,
       "candidate_postings": 7,
       "url": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs"
     },
@@ -633,21 +633,21 @@
     {
       "name": "greenhouse:okta",
       "status": "ok",
-      "total_postings": 345,
+      "total_postings": 343,
       "candidate_postings": 2,
       "url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs"
     },
     {
       "name": "greenhouse:oura",
       "status": "ok",
-      "total_postings": 107,
+      "total_postings": 105,
       "candidate_postings": 1,
       "url": "https://boards-api.greenhouse.io/v1/boards/oura/jobs"
     },
     {
       "name": "greenhouse:pinterest",
       "status": "ok",
-      "total_postings": 131,
+      "total_postings": 130,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs"
     },
@@ -678,7 +678,7 @@
     {
       "name": "greenhouse:samsara",
       "status": "ok",
-      "total_postings": 314,
+      "total_postings": 315,
       "candidate_postings": 1,
       "url": "https://boards-api.greenhouse.io/v1/boards/samsara/jobs"
     },
@@ -702,7 +702,7 @@
     {
       "name": "greenhouse:stripe",
       "status": "ok",
-      "total_postings": 734,
+      "total_postings": 732,
       "candidate_postings": 12,
       "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs"
     },
@@ -763,22 +763,18 @@
     },
     {
       "name": "workday:evolent.wd1.myworkdayjobs.com|evolent|external",
-      "status": "ok",
-      "total_postings": 24,
-      "candidate_postings": 0,
-      "url": "https://evolent.wd1.myworkdayjobs.com/wday/cxs/evolent/external/jobs"
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
     },
     {
       "name": "workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
-      "status": "ok",
-      "total_postings": 633,
-      "candidate_postings": 5,
-      "url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
     },
     {
       "name": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
       "status": "ok",
-      "total_postings": 403,
+      "total_postings": 401,
       "candidate_postings": 3,
       "url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
     },
@@ -790,23 +786,22 @@
   ],
   "quality": {
     "attempted_sources": 63,
-    "successful_sources": 49,
-    "failed_sources": 14,
-    "title_matched_candidates": 187,
+    "successful_sources": 47,
+    "failed_sources": 16,
+    "title_matched_candidates": 181,
     "eligible_after_structural_screen": 8,
     "employer_evidence_shortlist": 0,
     "requires_manual_review": 8,
     "excluded_by_reason": {
-      "adjacent_business_not_cyber_ic": 2,
+      "adjacent_business_not_cyber_ic": 1,
       "explicit_no_sponsorship_or_citizenship_requirement": 1,
       "not_eligible_US_location": 8,
-      "outside_seven_day_window": 162,
+      "outside_seven_day_window": 159,
       "salary_above_user_cap": 1,
       "six_plus_years_experience": 1,
-      "unverifiable_posting_date": 2,
       "verified_ineligible_specific_requisition": 2
     },
-    "run_seconds": 8.6
+    "run_seconds": 3.34
   },
   "disclaimer": "Sources are incomplete and some date fields are republished/approximate. Historical employer LCAs do not establish this vacancy will accept an H-1B transfer or PERM. Public professional contacts/hiring managers are not fabricated."
 }
