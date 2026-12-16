@@ -1,44 +1,18 @@
 {
-  "generated_at": "2026-12-15T05:39:17.121104-05:00",
+  "generated_at": "2026-12-16T01:23:18.511331-05:00",
   "window": {
-    "from": "2026-12-09",
-    "to": "2026-12-15"
+    "from": "2026-12-10",
+    "to": "2026-12-16"
   },
   "jobs": [
     {
-      "id": "ats-050aa6780881f26b",
+      "id": "ats-b4bc1d6007e70292",
       "employer": "Salesforce",
-      "title": "Salesforce Platform Security Architect - Security Hub",
+      "title": "Offensive AI Security Researcher",
       "posted": "2026-12-15",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Salesforce-Platform-Security-Architect---Security-Hub_JR372343-1",
-      "fit_score": 54,
-      "role_family": "security_engineering",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "hiring_manager_status": "Not identified",
-      "required_research": [
-        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
-        "Ask whether this requisition accepts H-1B change of employer and future PERM",
-        "Identify responsible hiring manager with public requisition/team evidence",
-        "Locate public job-specific LinkedIn announcement, if any",
-        "Find a publicly disclosed work email only, never infer address patterns",
-        "Verify job is currently open and location accepts Michigan resident",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Original job posting date not independently verified; may be republished/approximate",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "US employment eligibility/location must be confirmed",
-        "Worksite and Michigan eligibility not confirmed"
-      ]
-    },
-    {
-      "id": "ats-6da5522781c1a794",
-      "employer": "Salesforce",
-      "title": "Enterprise Application Security Engineer (MTS)",
-      "posted": "2026-12-14",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Enterprise-Application-Security-Engineer--MTS-_JR371447",
-      "fit_score": 85,
-      "role_family": "offensive_appsec",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
+      "fit_score": 73,
+      "role_family": "ai_security",
       "sponsorship_evidence": "C_ask_recruiter",
       "hiring_manager_status": "Not identified",
       "required_research": [
@@ -203,11 +177,11 @@
       ]
     },
     {
-      "id": "ats-041feb930a13d8d1",
+      "id": "ats-28e88c6e82aee5f8",
       "employer": "Anthropic",
-      "title": "[Seoul] Applied AI Architect, Cyber",
+      "title": "Applied AI Architect, Cyber",
       "posted": "2026-12-10",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
       "fit_score": 18,
       "role_family": "adjacent_other",
       "sponsorship_evidence": "A_verified_posting",
@@ -228,11 +202,11 @@
       ]
     },
     {
-      "id": "ats-28e88c6e82aee5f8",
+      "id": "ats-041feb930a13d8d1",
       "employer": "Anthropic",
-      "title": "[Tokyo] Applied AI Architect, Cyber",
+      "title": "Applied AI Architect, Cyber",
       "posted": "2026-12-10",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
       "fit_score": 18,
       "role_family": "adjacent_other",
       "sponsorship_evidence": "A_verified_posting",
