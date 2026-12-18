@@ -1,10 +1,58 @@
 {
-  "generated_at": "2026-12-17T13:14:42.124642-05:00",
+  "generated_at": "2026-12-18T12:59:58.041861-05:00",
   "window": {
-    "from": "2026-12-11",
-    "to": "2026-12-17"
+    "from": "2026-12-12",
+    "to": "2026-12-18"
   },
   "jobs": [
+    {
+      "id": "ats-22bd28c5d385b1fa",
+      "employer": "notion",
+      "title": "Customer Security Assurance Analyst",
+      "posted": "2026-12-18",
+      "url": "https://jobs.ashbyhq.com/notion/c2dbf320-838c-4740-8744-54393fc6f823/application",
+      "fit_score": 37,
+      "role_family": "adjacent_other",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "hiring_manager_status": "Not identified",
+      "required_research": [
+        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
+        "Ask whether this requisition accepts H-1B change of employer and future PERM",
+        "Identify responsible hiring manager with public requisition/team evidence",
+        "Locate public job-specific LinkedIn announcement, if any",
+        "Find a publicly disclosed work email only, never infer address patterns",
+        "Verify job is currently open and location accepts Michigan resident",
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Original job posting date not independently verified; may be republished/approximate",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "US employment eligibility/location must be confirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ]
+    },
+    {
+      "id": "ats-739511abf1e434ad",
+      "employer": "Anthropic",
+      "title": "Security Engineer - Threat Intel",
+      "posted": "2026-12-17",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513924008",
+      "fit_score": 77,
+      "role_family": "security_engineering",
+      "sponsorship_evidence": "A_verified_posting",
+      "hiring_manager_status": "Not identified",
+      "required_research": [
+        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
+        "Ask whether this requisition accepts H-1B change of employer and future PERM",
+        "Identify responsible hiring manager with public requisition/team evidence",
+        "Locate public job-specific LinkedIn announcement, if any",
+        "Find a publicly disclosed work email only, never infer address patterns",
+        "Verify job is currently open and location accepts Michigan resident",
+        "Full-time employment type not confirmed",
+        "Job description contains compensation above $250k; confirm relevant pay band",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ]
+    },
     {
       "id": "ats-c7b68de49bc6ba0f",
       "employer": "cohere",
@@ -102,78 +150,6 @@
         "Original job posting date not independently verified; may be republished/approximate",
         "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
         "US employment eligibility/location must be confirmed",
-        "Worksite and Michigan eligibility not confirmed"
-      ]
-    },
-    {
-      "id": "ats-eb874f5d2b819267",
-      "employer": "Geotab",
-      "title": "Product Security Specialist",
-      "posted": "2026-12-11",
-      "url": "https://job-boards.greenhouse.io/geotab/jobs/5504170008",
-      "fit_score": 68,
-      "role_family": "offensive_appsec",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "hiring_manager_status": "Not identified",
-      "required_research": [
-        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
-        "Ask whether this requisition accepts H-1B change of employer and future PERM",
-        "Identify responsible hiring manager with public requisition/team evidence",
-        "Locate public job-specific LinkedIn announcement, if any",
-        "Find a publicly disclosed work email only, never infer address patterns",
-        "Verify job is currently open and location accepts Michigan resident",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "Worksite and Michigan eligibility not confirmed"
-      ]
-    },
-    {
-      "id": "ats-6e580b56afc9fe38",
-      "employer": "Coinbase",
-      "title": "Security Engineer, Infrastructure",
-      "posted": "2026-12-11",
-      "url": "https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961",
-      "fit_score": 53,
-      "role_family": "security_engineering",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "hiring_manager_status": "Not identified",
-      "required_research": [
-        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
-        "Ask whether this requisition accepts H-1B change of employer and future PERM",
-        "Identify responsible hiring manager with public requisition/team evidence",
-        "Locate public job-specific LinkedIn announcement, if any",
-        "Find a publicly disclosed work email only, never infer address patterns",
-        "Verify job is currently open and location accepts Michigan resident",
-        "Confirm Michigan is permitted for this US-remote position",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Full-time employment type not confirmed",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed"
-      ]
-    },
-    {
-      "id": "ats-0e4e90aa07f95d92",
-      "employer": "Okta",
-      "title": "Security Software Architect, AI",
-      "posted": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469066",
-      "fit_score": 18,
-      "role_family": "adjacent_other",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "hiring_manager_status": "Not identified",
-      "required_research": [
-        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
-        "Ask whether this requisition accepts H-1B change of employer and future PERM",
-        "Identify responsible hiring manager with public requisition/team evidence",
-        "Locate public job-specific LinkedIn announcement, if any",
-        "Find a publicly disclosed work email only, never infer address patterns",
-        "Verify job is currently open and location accepts Michigan resident",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Full-time employment type not confirmed",
-        "Job description contains compensation above $250k; confirm relevant pay band",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
         "Worksite and Michigan eligibility not confirmed"
       ]
     }
