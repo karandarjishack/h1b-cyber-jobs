@@ -1,9 +1,9 @@
 {
   "engine_version": "3.0",
-  "generated_at": "2026-12-19T12:29:07.897007-05:00",
+  "generated_at": "2026-12-20T12:38:25.694814-05:00",
   "window": {
-    "from": "2026-12-13",
-    "to": "2026-12-19"
+    "from": "2026-12-14",
+    "to": "2026-12-20"
   },
   "verified_history": [],
   "research_pending": [
@@ -147,52 +147,6 @@
       "verification_status": "research_pending"
     },
     {
-      "id": "ats-eea95f3a1202784d",
-      "employer": "Elastic",
-      "title": "Software Engineer II - Kibana Platform Security",
-      "location": "Portugal",
-      "posted": "2026-12-18",
-      "posted_date_quality": "greenhouse_first_published",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8501889&gh_jid=8501889",
-      "salary": null,
-      "years_required": null,
-      "keywords_matched": [
-        "VAPT",
-        "Identity Security",
-        "Application Security"
-      ],
-      "fit_score": 13,
-      "seniority": "core",
-      "role_family": "adjacent_other",
-      "location_verdict": "location_pending",
-      "relevance_status": "low",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
-      "sponsorship_entity": "Elastic",
-      "sponsorship_source": null,
-      "perm_status": "Not verified",
-      "department": "Platform - Application Experience",
-      "requisition_id": "8501889",
-      "source_board": "greenhouse:elastic",
-      "source_verified": true,
-      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
-      "hiring_manager_status": "Not identified",
-      "hiring_manager_name": null,
-      "hiring_manager_email": null,
-      "hiring_post_url": null,
-      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: VAPT, Identity Security, Application Security.",
-      "review_reasons": [
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Full-time employment type not confirmed",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "US employment eligibility/location must be confirmed",
-        "Worksite and Michigan eligibility not confirmed"
-      ],
-      "verification_status": "research_pending"
-    },
-    {
       "id": "ats-a28045d922dc4612",
       "employer": "Elastic",
       "title": "Software Engineer II - Kibana Platform Security",
@@ -219,6 +173,52 @@
       "perm_status": "Not verified",
       "department": "Platform - Application Experience",
       "requisition_id": "8501890",
+      "source_board": "greenhouse:elastic",
+      "source_verified": true,
+      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
+      "hiring_manager_status": "Not identified",
+      "hiring_manager_name": null,
+      "hiring_manager_email": null,
+      "hiring_post_url": null,
+      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: VAPT, Identity Security, Application Security.",
+      "review_reasons": [
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Full-time employment type not confirmed",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "US employment eligibility/location must be confirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ],
+      "verification_status": "research_pending"
+    },
+    {
+      "id": "ats-eea95f3a1202784d",
+      "employer": "Elastic",
+      "title": "Software Engineer II - Kibana Platform Security",
+      "location": "Portugal",
+      "posted": "2026-12-18",
+      "posted_date_quality": "greenhouse_first_published",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8501889&gh_jid=8501889",
+      "salary": null,
+      "years_required": null,
+      "keywords_matched": [
+        "VAPT",
+        "Identity Security",
+        "Application Security"
+      ],
+      "fit_score": 13,
+      "seniority": "core",
+      "role_family": "adjacent_other",
+      "location_verdict": "location_pending",
+      "relevance_status": "low",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
+      "sponsorship_entity": "Elastic",
+      "sponsorship_source": null,
+      "perm_status": "Not verified",
+      "department": "Platform - Application Experience",
+      "requisition_id": "8501889",
       "source_board": "greenhouse:elastic",
       "source_verified": true,
       "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
@@ -534,7 +534,7 @@
     {
       "name": "ashby:exa",
       "status": "ok",
-      "total_postings": 73,
+      "total_postings": 70,
       "candidate_postings": 1,
       "url": "https://api.ashbyhq.com/posting-api/job-board/exa?includeCompensation=true"
     },
@@ -583,14 +583,14 @@
     {
       "name": "ashby:notion",
       "status": "ok",
-      "total_postings": 173,
+      "total_postings": 172,
       "candidate_postings": 5,
       "url": "https://api.ashbyhq.com/posting-api/job-board/notion?includeCompensation=true"
     },
     {
       "name": "ashby:openai",
       "status": "ok",
-      "total_postings": 907,
+      "total_postings": 904,
       "candidate_postings": 34,
       "url": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true"
     },
@@ -623,7 +623,7 @@
     {
       "name": "ashby:thinkingmachines",
       "status": "ok",
-      "total_postings": 54,
+      "total_postings": 53,
       "candidate_postings": 3,
       "url": "https://api.ashbyhq.com/posting-api/job-board/thinkingmachines?includeCompensation=true"
     },
@@ -644,21 +644,21 @@
     {
       "name": "greenhouse:affirm",
       "status": "ok",
-      "total_postings": 219,
+      "total_postings": 218,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs"
     },
     {
       "name": "greenhouse:anthropic",
       "status": "ok",
-      "total_postings": 726,
+      "total_postings": 725,
       "candidate_postings": 34,
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"
     },
     {
       "name": "greenhouse:brex",
       "status": "ok",
-      "total_postings": 283,
+      "total_postings": 278,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/brex/jobs"
     },
@@ -672,7 +672,7 @@
     {
       "name": "greenhouse:cloudflare",
       "status": "ok",
-      "total_postings": 561,
+      "total_postings": 560,
       "candidate_postings": 19,
       "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs"
     },
@@ -705,14 +705,14 @@
     {
       "name": "greenhouse:doordashusa",
       "status": "ok",
-      "total_postings": 389,
+      "total_postings": 388,
       "candidate_postings": 2,
       "url": "https://boards-api.greenhouse.io/v1/boards/doordashusa/jobs"
     },
     {
       "name": "greenhouse:elastic",
       "status": "ok",
-      "total_postings": 324,
+      "total_postings": 323,
       "candidate_postings": 6,
       "url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs"
     },
@@ -816,14 +816,14 @@
     {
       "name": "greenhouse:robinhood",
       "status": "ok",
-      "total_postings": 214,
+      "total_postings": 215,
       "candidate_postings": 2,
       "url": "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs"
     },
     {
       "name": "greenhouse:samsara",
       "status": "ok",
-      "total_postings": 314,
+      "total_postings": 308,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/samsara/jobs"
     },
@@ -847,7 +847,7 @@
     {
       "name": "greenhouse:stripe",
       "status": "ok",
-      "total_postings": 741,
+      "total_postings": 740,
       "candidate_postings": 10,
       "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs"
     },
@@ -919,7 +919,7 @@
     {
       "name": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
       "status": "ok",
-      "total_postings": 374,
+      "total_postings": 373,
       "candidate_postings": 3,
       "url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
     },
@@ -947,7 +947,7 @@
       "unverifiable_posting_date": 1,
       "verified_ineligible_specific_requisition": 2
     },
-    "run_seconds": 3.48
+    "run_seconds": 5.79
   },
   "disclaimer": "Sources are incomplete and some date fields are republished/approximate. Historical employer LCAs do not establish this vacancy will accept an H-1B transfer or PERM. Public professional contacts/hiring managers are not fabricated."
 }

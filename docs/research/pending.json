@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T12:29:07.897007-05:00",
+  "generated_at": "2026-12-20T12:38:25.694814-05:00",
   "window": {
-    "from": "2026-12-13",
-    "to": "2026-12-19"
+    "from": "2026-12-14",
+    "to": "2026-12-20"
   },
   "jobs": [
     {
@@ -82,11 +82,11 @@
       ]
     },
     {
-      "id": "ats-eea95f3a1202784d",
+      "id": "ats-a28045d922dc4612",
       "employer": "Elastic",
       "title": "Software Engineer II - Kibana Platform Security",
       "posted": "2026-12-18",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8501889&gh_jid=8501889",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8501890&gh_jid=8501890",
       "fit_score": 13,
       "role_family": "adjacent_other",
       "sponsorship_evidence": "C_ask_recruiter",
@@ -108,11 +108,11 @@
       ]
     },
     {
-      "id": "ats-a28045d922dc4612",
+      "id": "ats-eea95f3a1202784d",
       "employer": "Elastic",
       "title": "Software Engineer II - Kibana Platform Security",
       "posted": "2026-12-18",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8501890&gh_jid=8501890",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8501889&gh_jid=8501889",
       "fit_score": 13,
       "role_family": "adjacent_other",
       "sponsorship_evidence": "C_ask_recruiter",
