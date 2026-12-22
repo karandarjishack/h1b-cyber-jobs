@@ -1,146 +1,12 @@
 {
   "engine_version": "3.0",
-  "generated_at": "2026-12-21T16:30:58.589113-05:00",
+  "generated_at": "2026-12-22T14:50:36.283896-05:00",
   "window": {
-    "from": "2026-12-15",
-    "to": "2026-12-21"
+    "from": "2026-12-16",
+    "to": "2026-12-22"
   },
   "verified_history": [],
   "research_pending": [
-    {
-      "id": "ats-eaa7bfb287bc2950",
-      "employer": "Unisys",
-      "title": "Systems Engineer - Incident Response Support Team (OVERNIGHT SHIFT)",
-      "location": "USA Remote",
-      "posted": "2026-12-21",
-      "posted_date_quality": "workday_relative",
-      "url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/USA-Remote/Systems-Engineer---Incident-Response-Support-Team--OVERNIGHT-SHIFT-_REQ577010",
-      "salary": null,
-      "years_required": null,
-      "keywords_matched": [
-        "Incident Response"
-      ],
-      "fit_score": 51,
-      "seniority": "core",
-      "role_family": "detection_response",
-      "location_verdict": "us_remote_unverified",
-      "relevance_status": "low",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
-      "sponsorship_entity": "Unisys",
-      "sponsorship_source": null,
-      "perm_status": "Not verified",
-      "department": null,
-      "requisition_id": "/job/USA-Remote/Systems-Engineer---Incident-Response-Support-Team--OVERNIGHT-SHIFT-_REQ577010",
-      "source_board": "workday:unisys.wd5.myworkdayjobs.com|unisys|External",
-      "source_verified": true,
-      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
-      "hiring_manager_status": "Not identified",
-      "hiring_manager_name": null,
-      "hiring_manager_email": null,
-      "hiring_post_url": null,
-      "why_fit": "Core cyber role: detection response. Matched technologies: Incident Response.",
-      "review_reasons": [
-        "Confirm Michigan is permitted for this US-remote position",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Full-time employment type not confirmed",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Original job posting date not independently verified; may be republished/approximate",
-        "Technical fit not sufficiently supported by job description"
-      ],
-      "verification_status": "research_pending"
-    },
-    {
-      "id": "ats-597f449a357c3de9",
-      "employer": "Unisys",
-      "title": "System Engineer - Incident Response Support Team",
-      "location": "USA Remote",
-      "posted": "2026-12-21",
-      "posted_date_quality": "workday_relative",
-      "url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/USA-Remote/System-Engineer---Incident-Response-Support-Team_REQ577011",
-      "salary": null,
-      "years_required": null,
-      "keywords_matched": [
-        "Incident Response"
-      ],
-      "fit_score": 51,
-      "seniority": "core",
-      "role_family": "detection_response",
-      "location_verdict": "us_remote_unverified",
-      "relevance_status": "low",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
-      "sponsorship_entity": "Unisys",
-      "sponsorship_source": null,
-      "perm_status": "Not verified",
-      "department": null,
-      "requisition_id": "/job/USA-Remote/System-Engineer---Incident-Response-Support-Team_REQ577011",
-      "source_board": "workday:unisys.wd5.myworkdayjobs.com|unisys|External",
-      "source_verified": true,
-      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
-      "hiring_manager_status": "Not identified",
-      "hiring_manager_name": null,
-      "hiring_manager_email": null,
-      "hiring_post_url": null,
-      "why_fit": "Core cyber role: detection response. Matched technologies: Incident Response.",
-      "review_reasons": [
-        "Confirm Michigan is permitted for this US-remote position",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Full-time employment type not confirmed",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Original job posting date not independently verified; may be republished/approximate",
-        "Technical fit not sufficiently supported by job description"
-      ],
-      "verification_status": "research_pending"
-    },
-    {
-      "id": "ats-c18b772b42b3cd90",
-      "employer": "CrowdStrike",
-      "title": "Security Advisor II, Falcon Complete (Remote)",
-      "location": "USA - Remote",
-      "posted": "2026-12-21",
-      "posted_date_quality": "workday_start_date_unverified",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote/Security-Advisor-II--Falcon-Complete--Remote-_R31353-1",
-      "salary": null,
-      "years_required": null,
-      "keywords_matched": [
-        "CrowdStrike Falcon",
-        "SIEM",
-        "XDR",
-        "MITRE ATT&CK",
-        "Incident Response"
-      ],
-      "fit_score": 30,
-      "seniority": "core",
-      "role_family": "adjacent_other",
-      "location_verdict": "us_remote_unverified",
-      "relevance_status": "low",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
-      "sponsorship_entity": "CrowdStrike",
-      "sponsorship_source": null,
-      "perm_status": "Not verified",
-      "department": null,
-      "requisition_id": "R31353",
-      "source_board": "workday:crowdstrike.wd5.myworkdayjobs.com|crowdstrike|crowdstrikecareers",
-      "source_verified": true,
-      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
-      "hiring_manager_status": "Not identified",
-      "hiring_manager_name": null,
-      "hiring_manager_email": null,
-      "hiring_post_url": null,
-      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: CrowdStrike Falcon, SIEM, XDR, MITRE ATT&CK, Incident Response.",
-      "review_reasons": [
-        "Confirm Michigan is permitted for this US-remote position",
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Original job posting date not independently verified; may be republished/approximate"
-      ],
-      "verification_status": "research_pending"
-    },
     {
       "id": "ats-22bd28c5d385b1fa",
       "employer": "notion",
@@ -235,52 +101,6 @@
       "verification_status": "research_pending"
     },
     {
-      "id": "ats-a28045d922dc4612",
-      "employer": "Elastic",
-      "title": "Software Engineer II - Kibana Platform Security",
-      "location": "Greece",
-      "posted": "2026-12-18",
-      "posted_date_quality": "greenhouse_first_published",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8501890&gh_jid=8501890",
-      "salary": null,
-      "years_required": null,
-      "keywords_matched": [
-        "VAPT",
-        "Identity Security",
-        "Application Security"
-      ],
-      "fit_score": 13,
-      "seniority": "core",
-      "role_family": "adjacent_other",
-      "location_verdict": "location_pending",
-      "relevance_status": "low",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
-      "sponsorship_entity": "Elastic",
-      "sponsorship_source": null,
-      "perm_status": "Not verified",
-      "department": "Platform - Application Experience",
-      "requisition_id": "8501890",
-      "source_board": "greenhouse:elastic",
-      "source_verified": true,
-      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
-      "hiring_manager_status": "Not identified",
-      "hiring_manager_name": null,
-      "hiring_manager_email": null,
-      "hiring_post_url": null,
-      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: VAPT, Identity Security, Application Security.",
-      "review_reasons": [
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Full-time employment type not confirmed",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "US employment eligibility/location must be confirmed",
-        "Worksite and Michigan eligibility not confirmed"
-      ],
-      "verification_status": "research_pending"
-    },
-    {
       "id": "ats-6ff077c3327fcf13",
       "employer": "Elastic",
       "title": "Software Engineer II - Kibana Platform Security",
@@ -353,6 +173,52 @@
       "perm_status": "Not verified",
       "department": "Platform - Application Experience",
       "requisition_id": "8501889",
+      "source_board": "greenhouse:elastic",
+      "source_verified": true,
+      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
+      "hiring_manager_status": "Not identified",
+      "hiring_manager_name": null,
+      "hiring_manager_email": null,
+      "hiring_post_url": null,
+      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: VAPT, Identity Security, Application Security.",
+      "review_reasons": [
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Full-time employment type not confirmed",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "US employment eligibility/location must be confirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ],
+      "verification_status": "research_pending"
+    },
+    {
+      "id": "ats-a28045d922dc4612",
+      "employer": "Elastic",
+      "title": "Software Engineer II - Kibana Platform Security",
+      "location": "Greece",
+      "posted": "2026-12-18",
+      "posted_date_quality": "greenhouse_first_published",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8501890&gh_jid=8501890",
+      "salary": null,
+      "years_required": null,
+      "keywords_matched": [
+        "VAPT",
+        "Identity Security",
+        "Application Security"
+      ],
+      "fit_score": 13,
+      "seniority": "core",
+      "role_family": "adjacent_other",
+      "location_verdict": "location_pending",
+      "relevance_status": "low",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
+      "sponsorship_entity": "Elastic",
+      "sponsorship_source": null,
+      "perm_status": "Not verified",
+      "department": "Platform - Application Experience",
+      "requisition_id": "8501890",
       "source_board": "greenhouse:elastic",
       "source_verified": true,
       "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
@@ -506,52 +372,6 @@
         "Worksite and Michigan eligibility not confirmed"
       ],
       "verification_status": "research_pending"
-    },
-    {
-      "id": "ats-b4bc1d6007e70292",
-      "employer": "Salesforce",
-      "title": "Offensive AI Security Researcher",
-      "location": "Israel - Tel Aviv",
-      "posted": "2026-12-15",
-      "posted_date_quality": "workday_start_date_unverified",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
-      "salary": null,
-      "years_required": 2,
-      "keywords_matched": [
-        "VAPT",
-        "MITRE ATT&CK",
-        "Python",
-        "Application Security",
-        "AI Security"
-      ],
-      "fit_score": 73,
-      "seniority": "core",
-      "role_family": "ai_security",
-      "location_verdict": "location_pending",
-      "relevance_status": "potential",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
-      "sponsorship_entity": "Salesforce",
-      "sponsorship_source": null,
-      "perm_status": "Not verified",
-      "department": null,
-      "requisition_id": "JR363149",
-      "source_board": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
-      "source_verified": true,
-      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
-      "hiring_manager_status": "Not identified",
-      "hiring_manager_name": null,
-      "hiring_manager_email": null,
-      "hiring_post_url": null,
-      "why_fit": "Core cyber role: ai security. Matched technologies: VAPT, MITRE ATT&CK, Python, Application Security, AI Security.",
-      "review_reasons": [
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Original job posting date not independently verified; may be republished/approximate",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "US employment eligibility/location must be confirmed",
-        "Worksite and Michigan eligibility not confirmed"
-      ],
-      "verification_status": "research_pending"
     }
   ],
   "sources": [
@@ -570,14 +390,14 @@
     {
       "name": "ashby:exa",
       "status": "ok",
-      "total_postings": 69,
+      "total_postings": 68,
       "candidate_postings": 1,
       "url": "https://api.ashbyhq.com/posting-api/job-board/exa?includeCompensation=true"
     },
     {
       "name": "ashby:fal-ai",
       "status": "ok",
-      "total_postings": 55,
+      "total_postings": 54,
       "candidate_postings": 1,
       "url": "https://api.ashbyhq.com/posting-api/job-board/fal-ai?includeCompensation=true"
     },
@@ -591,7 +411,7 @@
     {
       "name": "ashby:lambda",
       "status": "ok",
-      "total_postings": 116,
+      "total_postings": 118,
       "candidate_postings": 0,
       "url": "https://api.ashbyhq.com/posting-api/job-board/lambda?includeCompensation=true"
     },
@@ -612,35 +432,35 @@
     {
       "name": "ashby:mercor",
       "status": "ok",
-      "total_postings": 95,
+      "total_postings": 93,
       "candidate_postings": 2,
       "url": "https://api.ashbyhq.com/posting-api/job-board/mercor?includeCompensation=true"
     },
     {
       "name": "ashby:notion",
       "status": "ok",
-      "total_postings": 174,
+      "total_postings": 176,
       "candidate_postings": 5,
       "url": "https://api.ashbyhq.com/posting-api/job-board/notion?includeCompensation=true"
     },
     {
       "name": "ashby:openai",
       "status": "ok",
-      "total_postings": 896,
+      "total_postings": 892,
       "candidate_postings": 34,
       "url": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true"
     },
     {
       "name": "ashby:ramp",
       "status": "ok",
-      "total_postings": 181,
+      "total_postings": 180,
       "candidate_postings": 3,
       "url": "https://api.ashbyhq.com/posting-api/job-board/ramp?includeCompensation=true"
     },
     {
       "name": "ashby:replit",
       "status": "ok",
-      "total_postings": 33,
+      "total_postings": 31,
       "candidate_postings": 4,
       "url": "https://api.ashbyhq.com/posting-api/job-board/replit?includeCompensation=true"
     },
@@ -652,7 +472,7 @@
     {
       "name": "ashby:snowflake",
       "status": "ok",
-      "total_postings": 399,
+      "total_postings": 401,
       "candidate_postings": 4,
       "url": "https://api.ashbyhq.com/posting-api/job-board/snowflake?includeCompensation=true"
     },
@@ -666,49 +486,49 @@
     {
       "name": "ashby:webflow",
       "status": "ok",
-      "total_postings": 18,
+      "total_postings": 16,
       "candidate_postings": 0,
       "url": "https://api.ashbyhq.com/posting-api/job-board/webflow?includeCompensation=true"
     },
     {
       "name": "ashby:writer",
       "status": "ok",
-      "total_postings": 47,
+      "total_postings": 45,
       "candidate_postings": 3,
       "url": "https://api.ashbyhq.com/posting-api/job-board/writer?includeCompensation=true"
     },
     {
       "name": "greenhouse:affirm",
       "status": "ok",
-      "total_postings": 215,
+      "total_postings": 211,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs"
     },
     {
       "name": "greenhouse:anthropic",
       "status": "ok",
-      "total_postings": 725,
+      "total_postings": 731,
       "candidate_postings": 34,
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"
     },
     {
       "name": "greenhouse:brex",
       "status": "ok",
-      "total_postings": 280,
+      "total_postings": 282,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/brex/jobs"
     },
     {
       "name": "greenhouse:chime",
       "status": "ok",
-      "total_postings": 76,
+      "total_postings": 77,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/chime/jobs"
     },
     {
       "name": "greenhouse:cloudflare",
       "status": "ok",
-      "total_postings": 557,
+      "total_postings": 558,
       "candidate_postings": 19,
       "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs"
     },
@@ -722,14 +542,14 @@
     {
       "name": "greenhouse:datadog",
       "status": "ok",
-      "total_postings": 390,
+      "total_postings": 394,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs"
     },
     {
       "name": "greenhouse:discord",
       "status": "ok",
-      "total_postings": 23,
+      "total_postings": 24,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/discord/jobs"
     },
@@ -741,14 +561,14 @@
     {
       "name": "greenhouse:doordashusa",
       "status": "ok",
-      "total_postings": 386,
+      "total_postings": 392,
       "candidate_postings": 2,
       "url": "https://boards-api.greenhouse.io/v1/boards/doordashusa/jobs"
     },
     {
       "name": "greenhouse:elastic",
       "status": "ok",
-      "total_postings": 322,
+      "total_postings": 318,
       "candidate_postings": 6,
       "url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs"
     },
@@ -769,7 +589,7 @@
     {
       "name": "greenhouse:gusto",
       "status": "ok",
-      "total_postings": 84,
+      "total_postings": 83,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/gusto/jobs"
     },
@@ -781,14 +601,14 @@
     {
       "name": "greenhouse:instacart",
       "status": "ok",
-      "total_postings": 72,
+      "total_postings": 73,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/instacart/jobs"
     },
     {
       "name": "greenhouse:intercom",
       "status": "ok",
-      "total_postings": 158,
+      "total_postings": 159,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/intercom/jobs"
     },
@@ -802,7 +622,7 @@
     {
       "name": "greenhouse:lyft",
       "status": "ok",
-      "total_postings": 141,
+      "total_postings": 158,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/lyft/jobs"
     },
@@ -814,21 +634,21 @@
     {
       "name": "greenhouse:okta",
       "status": "ok",
-      "total_postings": 336,
+      "total_postings": 328,
       "candidate_postings": 2,
       "url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs"
     },
     {
       "name": "greenhouse:oura",
       "status": "ok",
-      "total_postings": 96,
+      "total_postings": 98,
       "candidate_postings": 1,
       "url": "https://boards-api.greenhouse.io/v1/boards/oura/jobs"
     },
     {
       "name": "greenhouse:pinterest",
       "status": "ok",
-      "total_postings": 127,
+      "total_postings": 122,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs"
     },
@@ -845,28 +665,28 @@
     {
       "name": "greenhouse:reddit",
       "status": "ok",
-      "total_postings": 174,
+      "total_postings": 172,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/reddit/jobs"
     },
     {
       "name": "greenhouse:robinhood",
       "status": "ok",
-      "total_postings": 214,
+      "total_postings": 218,
       "candidate_postings": 2,
       "url": "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs"
     },
     {
       "name": "greenhouse:samsara",
       "status": "ok",
-      "total_postings": 314,
+      "total_postings": 315,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/samsara/jobs"
     },
     {
       "name": "greenhouse:scaleai",
       "status": "ok",
-      "total_postings": 150,
+      "total_postings": 151,
       "candidate_postings": 3,
       "url": "https://boards-api.greenhouse.io/v1/boards/scaleai/jobs"
     },
@@ -883,7 +703,7 @@
     {
       "name": "greenhouse:stripe",
       "status": "ok",
-      "total_postings": 733,
+      "total_postings": 729,
       "candidate_postings": 9,
       "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs"
     },
@@ -939,17 +759,13 @@
     },
     {
       "name": "workday:crowdstrike.wd5.myworkdayjobs.com|crowdstrike|crowdstrikecareers",
-      "status": "ok",
-      "total_postings": 1084,
-      "candidate_postings": 1,
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs"
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
     },
     {
       "name": "workday:evolent.wd1.myworkdayjobs.com|evolent|external",
-      "status": "ok",
-      "total_postings": 22,
-      "candidate_postings": 0,
-      "url": "https://evolent.wd1.myworkdayjobs.com/wday/cxs/evolent/external/jobs"
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
     },
     {
       "name": "workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
@@ -959,37 +775,34 @@
     {
       "name": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
       "status": "ok",
-      "total_postings": 354,
+      "total_postings": 335,
       "candidate_postings": 1,
       "url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
     },
     {
       "name": "workday:unisys.wd5.myworkdayjobs.com|unisys|External",
-      "status": "ok",
-      "total_postings": 277,
-      "candidate_postings": 7,
-      "url": "https://unisys.wd5.myworkdayjobs.com/wday/cxs/unisys/External/jobs"
+      "status": "error",
+      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
     }
   ],
   "quality": {
     "attempted_sources": 63,
-    "successful_sources": 50,
-    "failed_sources": 13,
-    "title_matched_candidates": 181,
-    "eligible_after_structural_screen": 12,
+    "successful_sources": 47,
+    "failed_sources": 16,
+    "title_matched_candidates": 173,
+    "eligible_after_structural_screen": 8,
     "employer_evidence_shortlist": 0,
-    "requires_manual_review": 12,
+    "requires_manual_review": 8,
     "excluded_by_reason": {
       "adjacent_business_not_cyber_ic": 1,
       "explicit_no_sponsorship_or_citizenship_requirement": 2,
-      "not_eligible_US_location": 3,
+      "not_eligible_US_location": 2,
       "onsite_outside_target_regions": 2,
-      "outside_seven_day_window": 156,
+      "outside_seven_day_window": 155,
       "salary_above_user_cap": 1,
-      "unverifiable_posting_date": 2,
       "verified_ineligible_specific_requisition": 2
     },
-    "run_seconds": 8.68
+    "run_seconds": 14.79
   },
   "disclaimer": "Sources are incomplete and some date fields are republished/approximate. Historical employer LCAs do not establish this vacancy will accept an H-1B transfer or PERM. Public professional contacts/hiring managers are not fabricated."
 }
