@@ -1,9 +1,9 @@
 {
   "engine_version": "3.0",
-  "generated_at": "2026-12-25T14:14:10.929618-05:00",
+  "generated_at": "2026-12-26T12:57:05.747693-05:00",
   "window": {
-    "from": "2026-12-19",
-    "to": "2026-12-25"
+    "from": "2026-12-20",
+    "to": "2026-12-26"
   },
   "verified_history": [],
   "research_pending": [
@@ -287,7 +287,7 @@
     {
       "name": "ashby:snowflake",
       "status": "ok",
-      "total_postings": 399,
+      "total_postings": 398,
       "candidate_postings": 5,
       "url": "https://api.ashbyhq.com/posting-api/job-board/snowflake?includeCompensation=true"
     },
@@ -322,7 +322,7 @@
     {
       "name": "greenhouse:anthropic",
       "status": "ok",
-      "total_postings": 736,
+      "total_postings": 738,
       "candidate_postings": 35,
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"
     },
@@ -449,7 +449,7 @@
     {
       "name": "greenhouse:okta",
       "status": "ok",
-      "total_postings": 314,
+      "total_postings": 313,
       "candidate_postings": 2,
       "url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs"
     },
@@ -463,7 +463,7 @@
     {
       "name": "greenhouse:pinterest",
       "status": "ok",
-      "total_postings": 136,
+      "total_postings": 135,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs"
     },
@@ -487,14 +487,14 @@
     {
       "name": "greenhouse:robinhood",
       "status": "ok",
-      "total_postings": 218,
+      "total_postings": 217,
       "candidate_postings": 3,
       "url": "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs"
     },
     {
       "name": "greenhouse:samsara",
       "status": "ok",
-      "total_postings": 313,
+      "total_postings": 311,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/samsara/jobs"
     },
@@ -615,7 +615,7 @@
       "outside_seven_day_window": 167,
       "verified_ineligible_specific_requisition": 2
     },
-    "run_seconds": 12.55
+    "run_seconds": 4.31
   },
   "disclaimer": "Sources are incomplete and some date fields are republished/approximate. Historical employer LCAs do not establish this vacancy will accept an H-1B transfer or PERM. Public professional contacts/hiring managers are not fabricated."
 }
