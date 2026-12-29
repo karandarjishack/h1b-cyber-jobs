@@ -1,148 +1,12 @@
 {
   "engine_version": "3.0",
-  "generated_at": "2026-12-28T18:13:53.288528-05:00",
+  "generated_at": "2026-12-29T15:39:55.872735-05:00",
   "window": {
-    "from": "2026-12-22",
-    "to": "2026-12-28"
+    "from": "2026-12-23",
+    "to": "2026-12-29"
   },
   "verified_history": [],
-  "research_pending": [
-    {
-      "id": "ats-2dadc531700e57dd",
-      "employer": "Anthropic",
-      "title": "US Public Sector Compliance, Security GRC",
-      "location": "San Francisco, CA | New York City, NY",
-      "posted": "2026-12-22",
-      "posted_date_quality": "greenhouse_first_published",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517542008",
-      "salary": null,
-      "years_required": null,
-      "keywords_matched": [
-        "Identity Security"
-      ],
-      "fit_score": 4,
-      "seniority": "core",
-      "role_family": "adjacent_other",
-      "location_verdict": "location_pending",
-      "relevance_status": "low",
-      "sponsorship_evidence": "A_verified_posting",
-      "sponsorship_note": "Employer ATS posting refers to visa sponsorship. Confirm the specific H-1B transfer and PERM with recruiter.",
-      "sponsorship_entity": "Anthropic",
-      "sponsorship_source": "https://job-boards.greenhouse.io/anthropic/jobs/5517542008",
-      "perm_status": "Not verified",
-      "department": "Security",
-      "requisition_id": "5517542008",
-      "source_board": "greenhouse:anthropic",
-      "source_verified": true,
-      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
-      "hiring_manager_status": "Not identified",
-      "hiring_manager_name": null,
-      "hiring_manager_email": null,
-      "hiring_post_url": null,
-      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: Identity Security.",
-      "review_reasons": [
-        "Full-time employment type not confirmed",
-        "Job description contains compensation above $250k; confirm relevant pay band",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "Technical fit not sufficiently supported by job description",
-        "Worksite and Michigan eligibility not confirmed"
-      ],
-      "verification_status": "research_pending"
-    },
-    {
-      "id": "ats-b439e4424ae9bcf0",
-      "employer": "Salesforce",
-      "title": "Industry Security Executive, Financial Services, Office of the CISO",
-      "location": "3 Locations",
-      "posted": "2026-12-22",
-      "posted_date_quality": "workday_start_date_unverified",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Industry-Security-Executive--Financial-Services--Office-of-the-CISO_JR372429",
-      "salary": null,
-      "years_required": null,
-      "keywords_matched": [
-        "AI Security"
-      ],
-      "fit_score": 4,
-      "seniority": "core",
-      "role_family": "adjacent_other",
-      "location_verdict": "location_pending",
-      "relevance_status": "low",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
-      "sponsorship_entity": "Salesforce",
-      "sponsorship_source": null,
-      "perm_status": "Not verified",
-      "department": null,
-      "requisition_id": "JR372429",
-      "source_board": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
-      "source_verified": true,
-      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
-      "hiring_manager_status": "Not identified",
-      "hiring_manager_name": null,
-      "hiring_manager_email": null,
-      "hiring_post_url": null,
-      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: AI Security.",
-      "review_reasons": [
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Job description contains compensation above $250k; confirm relevant pay band",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Original job posting date not independently verified; may be republished/approximate",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "Technical fit not sufficiently supported by job description",
-        "US employment eligibility/location must be confirmed",
-        "Worksite and Michigan eligibility not confirmed"
-      ],
-      "verification_status": "research_pending"
-    },
-    {
-      "id": "ats-654fda74f50cd37c",
-      "employer": "Salesforce",
-      "title": "Industry Security Executive, Healthcare & Life Sciences, Office of the CISO",
-      "location": "Washington - Bellevue",
-      "posted": "2026-12-22",
-      "posted_date_quality": "workday_start_date_unverified",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Industry-Security-Executive--Healthcare---Life-Sciences--Office-of-the-CISO_JR372565-1",
-      "salary": null,
-      "years_required": null,
-      "keywords_matched": [
-        "AI Security"
-      ],
-      "fit_score": 4,
-      "seniority": "core",
-      "role_family": "adjacent_other",
-      "location_verdict": "location_pending",
-      "relevance_status": "low",
-      "sponsorship_evidence": "C_ask_recruiter",
-      "sponsorship_note": "No independently verified matching cyber-title LCA or explicit job sponsorship. Do NOT treat employer general H-1B filings as a sponsorship guarantee.",
-      "sponsorship_entity": "Salesforce",
-      "sponsorship_source": null,
-      "perm_status": "Not verified",
-      "department": null,
-      "requisition_id": "JR372565",
-      "source_board": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
-      "source_verified": true,
-      "application_link_evidence": "Listed on public employer ATS, final redirect not independently verified",
-      "hiring_manager_status": "Not identified",
-      "hiring_manager_name": null,
-      "hiring_manager_email": null,
-      "hiring_post_url": null,
-      "why_fit": "Adjacent role, not a confirmed core cybersecurity IC vacancy. Matched technologies: AI Security.",
-      "review_reasons": [
-        "Exact employing-entity H-1B sponsorship evidence missing",
-        "Job description contains compensation above $250k; confirm relevant pay band",
-        "Low technical relevance score; not an apply-ready recommendation",
-        "Minimum experience requirements not confirmed",
-        "Original job posting date not independently verified; may be republished/approximate",
-        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
-        "Technical fit not sufficiently supported by job description",
-        "Worksite and Michigan eligibility not confirmed"
-      ],
-      "verification_status": "research_pending"
-    }
-  ],
+  "research_pending": [],
   "sources": [
     {
       "name": "ashby:anthropic",
@@ -152,7 +16,7 @@
     {
       "name": "ashby:cohere",
       "status": "ok",
-      "total_postings": 141,
+      "total_postings": 140,
       "candidate_postings": 4,
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere?includeCompensation=true"
     },
@@ -166,14 +30,14 @@
     {
       "name": "ashby:fal-ai",
       "status": "ok",
-      "total_postings": 55,
+      "total_postings": 54,
       "candidate_postings": 1,
       "url": "https://api.ashbyhq.com/posting-api/job-board/fal-ai?includeCompensation=true"
     },
     {
       "name": "ashby:kin",
       "status": "ok",
-      "total_postings": 24,
+      "total_postings": 26,
       "candidate_postings": 0,
       "url": "https://api.ashbyhq.com/posting-api/job-board/kin?includeCompensation=true"
     },
@@ -241,7 +105,7 @@
     {
       "name": "ashby:snowflake",
       "status": "ok",
-      "total_postings": 391,
+      "total_postings": 392,
       "candidate_postings": 5,
       "url": "https://api.ashbyhq.com/posting-api/job-board/snowflake?includeCompensation=true"
     },
@@ -269,14 +133,14 @@
     {
       "name": "greenhouse:affirm",
       "status": "ok",
-      "total_postings": 197,
+      "total_postings": 199,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs"
     },
     {
       "name": "greenhouse:anthropic",
       "status": "ok",
-      "total_postings": 738,
+      "total_postings": 737,
       "candidate_postings": 35,
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"
     },
@@ -297,14 +161,14 @@
     {
       "name": "greenhouse:cloudflare",
       "status": "ok",
-      "total_postings": 536,
+      "total_postings": 534,
       "candidate_postings": 18,
       "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs"
     },
     {
       "name": "greenhouse:coinbase",
       "status": "ok",
-      "total_postings": 213,
+      "total_postings": 211,
       "candidate_postings": 7,
       "url": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs"
     },
@@ -318,7 +182,7 @@
     {
       "name": "greenhouse:discord",
       "status": "ok",
-      "total_postings": 27,
+      "total_postings": 26,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/discord/jobs"
     },
@@ -337,7 +201,7 @@
     {
       "name": "greenhouse:elastic",
       "status": "ok",
-      "total_postings": 311,
+      "total_postings": 298,
       "candidate_postings": 6,
       "url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs"
     },
@@ -358,7 +222,7 @@
     {
       "name": "greenhouse:gusto",
       "status": "ok",
-      "total_postings": 85,
+      "total_postings": 86,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/gusto/jobs"
     },
@@ -377,7 +241,7 @@
     {
       "name": "greenhouse:intercom",
       "status": "ok",
-      "total_postings": 171,
+      "total_postings": 187,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/intercom/jobs"
     },
@@ -391,7 +255,7 @@
     {
       "name": "greenhouse:lyft",
       "status": "ok",
-      "total_postings": 148,
+      "total_postings": 149,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/lyft/jobs"
     },
@@ -410,7 +274,7 @@
     {
       "name": "greenhouse:oura",
       "status": "ok",
-      "total_postings": 94,
+      "total_postings": 96,
       "candidate_postings": 1,
       "url": "https://boards-api.greenhouse.io/v1/boards/oura/jobs"
     },
@@ -441,14 +305,14 @@
     {
       "name": "greenhouse:robinhood",
       "status": "ok",
-      "total_postings": 214,
+      "total_postings": 215,
       "candidate_postings": 3,
       "url": "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs"
     },
     {
       "name": "greenhouse:samsara",
       "status": "ok",
-      "total_postings": 319,
+      "total_postings": 314,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/samsara/jobs"
     },
@@ -472,8 +336,8 @@
     {
       "name": "greenhouse:stripe",
       "status": "ok",
-      "total_postings": 721,
-      "candidate_postings": 8,
+      "total_postings": 720,
+      "candidate_postings": 7,
       "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs"
     },
     {
@@ -528,47 +392,57 @@
     },
     {
       "name": "workday:crowdstrike.wd5.myworkdayjobs.com|crowdstrike|crowdstrikecareers",
-      "status": "error",
-      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "total_postings": 1130,
+      "candidate_postings": 1,
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs"
     },
     {
       "name": "workday:evolent.wd1.myworkdayjobs.com|evolent|external",
-      "status": "error",
-      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "total_postings": 21,
+      "candidate_postings": 0,
+      "url": "https://evolent.wd1.myworkdayjobs.com/wday/cxs/evolent/external/jobs"
     },
     {
       "name": "workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
-      "status": "error",
-      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "total_postings": 628,
+      "candidate_postings": 6,
+      "url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "name": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
       "status": "ok",
-      "total_postings": 325,
-      "candidate_postings": 2,
+      "total_postings": 320,
+      "candidate_postings": 1,
       "url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
     },
     {
       "name": "workday:unisys.wd5.myworkdayjobs.com|unisys|External",
-      "status": "error",
-      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "total_postings": 271,
+      "candidate_postings": 7,
+      "url": "https://unisys.wd5.myworkdayjobs.com/wday/cxs/unisys/External/jobs"
     }
   ],
   "quality": {
     "attempted_sources": 63,
-    "successful_sources": 47,
-    "failed_sources": 16,
-    "title_matched_candidates": 172,
-    "eligible_after_structural_screen": 3,
+    "successful_sources": 51,
+    "failed_sources": 12,
+    "title_matched_candidates": 184,
+    "eligible_after_structural_screen": 0,
     "employer_evidence_shortlist": 0,
-    "requires_manual_review": 3,
+    "requires_manual_review": 0,
     "excluded_by_reason": {
-      "adjacent_business_not_cyber_ic": 1,
+      "adjacent_business_not_cyber_ic": 2,
+      "not_eligible_US_location": 1,
       "onsite_outside_target_regions": 1,
-      "outside_seven_day_window": 165,
+      "outside_seven_day_window": 174,
+      "unverifiable_posting_date": 4,
       "verified_ineligible_specific_requisition": 2
     },
-    "run_seconds": 4.31
+    "run_seconds": 9.68
   },
   "disclaimer": "Sources are incomplete and some date fields are republished/approximate. Historical employer LCAs do not establish this vacancy will accept an H-1B transfer or PERM. Public professional contacts/hiring managers are not fabricated."
 }
