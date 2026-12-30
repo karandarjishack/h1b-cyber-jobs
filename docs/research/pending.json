@@ -1,9 +1,37 @@
 {
-  "generated_at": "2026-12-29T15:39:55.872735-05:00",
+  "generated_at": "2026-12-30T15:06:39.177815-05:00",
   "window": {
-    "from": "2026-12-23",
-    "to": "2026-12-29"
+    "from": "2026-12-24",
+    "to": "2026-12-30"
   },
-  "jobs": [],
+  "jobs": [
+    {
+      "id": "ats-eb12066479abf05c",
+      "employer": "Salesforce",
+      "title": "Summer 2027 Intern - Product Management, Enterprise Security",
+      "posted": "2026-12-29",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
+      "fit_score": 4,
+      "role_family": "adjacent_other",
+      "sponsorship_evidence": "C_ask_recruiter",
+      "hiring_manager_status": "Not identified",
+      "required_research": [
+        "Check the exact employing entity and recent official DOL LCA/USCIS evidence",
+        "Ask whether this requisition accepts H-1B change of employer and future PERM",
+        "Identify responsible hiring manager with public requisition/team evidence",
+        "Locate public job-specific LinkedIn announcement, if any",
+        "Find a publicly disclosed work email only, never infer address patterns",
+        "Verify job is currently open and location accepts Michigan resident",
+        "Exact employing-entity H-1B sponsorship evidence missing",
+        "Low technical relevance score; not an apply-ready recommendation",
+        "Minimum experience requirements not confirmed",
+        "Original job posting date not independently verified; may be republished/approximate",
+        "Remote/hybrid eligibility for Detroit-based candidate unconfirmed",
+        "Technical fit not sufficiently supported by job description",
+        "US employment eligibility/location must be confirmed",
+        "Worksite and Michigan eligibility not confirmed"
+      ]
+    }
+  ],
   "note": "Research worklist, NOT verified sponsorship/manager contacts. Do not publish inferred names or emails."
 }
