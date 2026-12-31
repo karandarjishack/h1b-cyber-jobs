@@ -1,9 +1,9 @@
 {
   "engine_version": "3.0",
-  "generated_at": "2026-12-30T15:06:39.177815-05:00",
+  "generated_at": "2026-12-31T15:26:45.501732-05:00",
   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-30"
+    "from": "2026-12-25",
+    "to": "2026-12-31"
   },
   "verified_history": [],
   "research_pending": [
@@ -90,7 +90,7 @@
     {
       "name": "ashby:lambda",
       "status": "ok",
-      "total_postings": 117,
+      "total_postings": 116,
       "candidate_postings": 0,
       "url": "https://api.ashbyhq.com/posting-api/job-board/lambda?includeCompensation=true"
     },
@@ -132,7 +132,7 @@
     {
       "name": "ashby:ramp",
       "status": "ok",
-      "total_postings": 176,
+      "total_postings": 175,
       "candidate_postings": 3,
       "url": "https://api.ashbyhq.com/posting-api/job-board/ramp?includeCompensation=true"
     },
@@ -151,7 +151,7 @@
     {
       "name": "ashby:snowflake",
       "status": "ok",
-      "total_postings": 391,
+      "total_postings": 390,
       "candidate_postings": 5,
       "url": "https://api.ashbyhq.com/posting-api/job-board/snowflake?includeCompensation=true"
     },
@@ -179,14 +179,14 @@
     {
       "name": "greenhouse:affirm",
       "status": "ok",
-      "total_postings": 195,
+      "total_postings": 194,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs"
     },
     {
       "name": "greenhouse:anthropic",
       "status": "ok",
-      "total_postings": 735,
+      "total_postings": 736,
       "candidate_postings": 35,
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"
     },
@@ -207,7 +207,7 @@
     {
       "name": "greenhouse:cloudflare",
       "status": "ok",
-      "total_postings": 534,
+      "total_postings": 531,
       "candidate_postings": 18,
       "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs"
     },
@@ -221,7 +221,7 @@
     {
       "name": "greenhouse:datadog",
       "status": "ok",
-      "total_postings": 372,
+      "total_postings": 373,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs"
     },
@@ -247,7 +247,7 @@
     {
       "name": "greenhouse:elastic",
       "status": "ok",
-      "total_postings": 296,
+      "total_postings": 294,
       "candidate_postings": 6,
       "url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs"
     },
@@ -301,7 +301,7 @@
     {
       "name": "greenhouse:lyft",
       "status": "ok",
-      "total_postings": 156,
+      "total_postings": 155,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/lyft/jobs"
     },
@@ -320,7 +320,7 @@
     {
       "name": "greenhouse:oura",
       "status": "ok",
-      "total_postings": 96,
+      "total_postings": 97,
       "candidate_postings": 1,
       "url": "https://boards-api.greenhouse.io/v1/boards/oura/jobs"
     },
@@ -351,14 +351,14 @@
     {
       "name": "greenhouse:robinhood",
       "status": "ok",
-      "total_postings": 216,
+      "total_postings": 214,
       "candidate_postings": 3,
       "url": "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs"
     },
     {
       "name": "greenhouse:samsara",
       "status": "ok",
-      "total_postings": 311,
+      "total_postings": 307,
       "candidate_postings": 0,
       "url": "https://boards-api.greenhouse.io/v1/boards/samsara/jobs"
     },
@@ -382,7 +382,7 @@
     {
       "name": "greenhouse:stripe",
       "status": "ok",
-      "total_postings": 719,
+      "total_postings": 717,
       "candidate_postings": 7,
       "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs"
     },
@@ -394,7 +394,7 @@
     {
       "name": "lever:coalfire",
       "status": "ok",
-      "total_postings": 26,
+      "total_postings": 27,
       "candidate_postings": 0,
       "url": "https://api.lever.co/v0/postings/coalfire?mode=json"
     },
@@ -443,8 +443,10 @@
     },
     {
       "name": "workday:evolent.wd1.myworkdayjobs.com|evolent|external",
-      "status": "error",
-      "error": "RuntimeError: Public job feed unavailable: HTTPError HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "total_postings": 20,
+      "candidate_postings": 0,
+      "url": "https://evolent.wd1.myworkdayjobs.com/wday/cxs/evolent/external/jobs"
     },
     {
       "name": "workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
@@ -454,7 +456,7 @@
     {
       "name": "workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
       "status": "ok",
-      "total_postings": 312,
+      "total_postings": 300,
       "candidate_postings": 1,
       "url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
     },
@@ -466,19 +468,18 @@
   ],
   "quality": {
     "attempted_sources": 63,
-    "successful_sources": 47,
-    "failed_sources": 16,
+    "successful_sources": 48,
+    "failed_sources": 15,
     "title_matched_candidates": 170,
     "eligible_after_structural_screen": 1,
     "employer_evidence_shortlist": 0,
     "requires_manual_review": 1,
     "excluded_by_reason": {
       "adjacent_business_not_cyber_ic": 1,
-      "onsite_outside_target_regions": 1,
-      "outside_seven_day_window": 165,
+      "outside_seven_day_window": 166,
       "verified_ineligible_specific_requisition": 2
     },
-    "run_seconds": 4.64
+    "run_seconds": 3.99
   },
   "disclaimer": "Sources are incomplete and some date fields are republished/approximate. Historical employer LCAs do not establish this vacancy will accept an H-1B transfer or PERM. Public professional contacts/hiring managers are not fabricated."
 }
